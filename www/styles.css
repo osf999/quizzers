@@ -97,7 +97,8 @@ h2{font-size:26px}
 .ans{min-height:68px;border-radius:999px;padding:12px 20px;background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.55);color:#fff;font-size:21px;font-weight:500;text-align:center;transition:background .25s,color .25s,transform .1s}
 .ans:active{transform:scale(.98)}
 .ans[disabled]{pointer-events:none}
-.ans.picked{background:#fff;color:var(--cc);border-color:#fff;animation:pulse .6s infinite alternate}
+.ans.picked{background:#fff;color:var(--cc);border-color:#fff;animation:beat .7s ease-in-out infinite alternate}
+@keyframes beat{from{transform:scale(1);box-shadow:0 0 0 0 rgba(255,255,255,.6)}to{transform:scale(1.03);box-shadow:0 0 0 8px rgba(255,255,255,0)}}
 .ans.ok{background:var(--ok);border-color:#fff;color:#fff;animation:pop .45s}
 .ans.ko{background:var(--ko);border-color:#fff;color:#fff;animation:shake .4s}
 .ans.dim{opacity:.45}
