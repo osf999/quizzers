@@ -134,6 +134,10 @@ let view = 'home', tmp = {};
 function go(v, opts = {}){ view = v; Object.assign(tmp, opts); render(); window.scrollTo(0, 0); }
 
 /* ---------- viste ---------- */
+function champ(){
+  const best = S.players.reduce((b, p) => (p.stats.wins > (b ? b.stats.wins : 0) ? p : b), null);
+  return best ? `<div class="champ">👑 ${esc(best.name)} · ${best.stats.wins} ${best.stats.wins === 1 ? 'vittoria' : 'vittorie'}</div>` : '';
+}
 function render(){ app.innerHTML = (VIEWS[view] || VIEWS.home)(); }
 const VIEWS = {
   home(){
@@ -145,8 +149,9 @@ const VIEWS = {
       <button class="btn ghost block" data-act="go" data-v="stats">Statistiche e campioni</button>
       <button class="btn ghost block" data-act="go" data-v="settings">Impostazioni</button>
     </div>
+    ${champ()}
     <div class="spacer"></div>
-    <p class="muted" style="text-align:center">${QB.length} domande disponibili · ${S.used.size} già uscite</p>`;
+    <p class="muted" style="text-align:center">${QB.length} domande disponibili · ${S.used.size} già ${S.used.size === 1 ? 'uscita' : 'uscite'}</p>`;
   },
   players(){
     const sel = tmp.sel;
@@ -155,7 +160,7 @@ const VIEWS = {
     <div class="plist">${S.players.length ? S.players.map(p => `
       <div class="pcard ${sel.has(p.id) ? 'sel' : ''}">
         <button class="row grow" style="text-align:left" data-act="toggleP" data-id="${p.id}">
-          ${avatar(p)}<span class="who"><b>${esc(p.name)}</b><small>${ageOf(p)} anni · domande ${esc(bandLabel(bandOf(ageOf(p))))}${p.pawn ? ' · segnaposto ' + PAWNS.find(x => x.id === p.pawn).name.toLowerCase() : ''}</small></span>
+          ${avatar(p)}<span class="who"><b>${esc(p.name)}</b><small>${ageOf(p)} anni</small></span>
           <span class="check">${sel.has(p.id) ? '✓' : ''}</span>
         </button>
         <button class="icon-btn" style="background:transparent" data-act="editP" data-id="${p.id}" aria-label="Modifica">✎</button>
@@ -182,7 +187,7 @@ const VIEWS = {
     const g = S.game, p = pById(g.order[g.cur]);
     const pend = g.final[p.id];
     return `<div class="topbar"><button class="icon-btn" data-act="menu" aria-label="Menu">☰</button>
-      <div class="chips grow">${g.order.map((id, i) => { const x = pById(id); return `<span class="chip ${i === g.cur ? 'on' : ''}">${avatar(x)}${esc(x.name)}${g.final[id] ? '<span class="flag">★</span>' : ''}</span>`; }).join('')}</div></div>
+      <div class="chips grow">${g.order.map((id, i) => { const x = pById(id); return `<span class="chip ${i === g.cur ? 'on' : ''}" title="${esc(x.name)}" role="img" aria-label="${esc(x.name)}${i === g.cur ? ' (di turno)' : ''}">${avatar(x)}${g.final[id] ? '<span class="flag">★</span>' : ''}</span>`; }).join('')}</div></div>
     <div class="now">${avatar(p)}<div class="grow"><small>Tocca a</small><b>${esc(p.name)}</b><small>${ageOf(p)} anni · ${timeFor(p)} secondi per rispondere</small></div></div>
     ${pend ? `<div class="banner">★ ${esc(p.name)} è sull'ultima casella ma ha sbagliato la domanda finale: tira il dado e torna indietro di altrettante caselle, poi scegli il colore della casella.</div>
       <button class="btn gold block" data-act="dice" data-ctx="back">🎲 Tira e torna indietro</button>`
@@ -191,13 +196,12 @@ const VIEWS = {
     : `<p class="muted" style="margin:2px 0 -4px">Muovi la pedina e scegli il colore della casella:</p>
     <div class="cats">${CATS.map(c => `<button class="cat" style="background:var(--${c.id})" data-act="ask" data-c="${c.id}">${icon(c.id)}${esc(c.name)}</button>`).join('')}</div>
     <button class="btn gold block" data-act="finalPick">★ Domanda Finale</button>`}
-    <div class="spacer"></div>
-    <button class="btn ghost small block" data-act="pass">Passa il turno</button>`;
+    `;
   },
   question(){
     const Q = tmp.q, c = catById(Q.q.c), p = pById(S.game.order[S.game.cur]);
     const ph = Q.phase, total = Q.time, left = Q.left;
-    const R = 42, C = 2 * Math.PI * R, frac = Math.max(0, left / total);
+    const R = 42, C = 2 * Math.PI * R, off = ph === 'ready', frac = off ? 0 : Math.max(0, left / total);
     const ans = Q.answers.map((a, i) => {
       let cls = '';
       if (ph === 'picked' && i === Q.pick) cls = 'picked';
@@ -207,8 +211,8 @@ const VIEWS = {
     let foot = '';
     if (ph === 'ready') foot = `<button class="btn block" data-act="startTimer">⏱ Avvia il cronometro</button>
       <button class="linkbtn" data-act="flag">⚑ Segnala e cambia domanda</button>`;
-    else if (ph === 'running') foot = `<p class="muted" style="text-align:center">Tocca la risposta data da ${esc(p.name)}</p>`;
-    else if (ph === 'picked') foot = `<div class="suspense">Vediamo…</div>`;
+    else if (ph === 'running') foot = `<p class="muted" style="text-align:center;margin:0">Tocca la risposta data da ${esc(p.name)}</p>`;
+    else if (ph === 'picked') foot = `<p class="muted" style="margin:0" aria-hidden="true">&nbsp;</p>`;
     else {
       const ok = Q.pick === Q.correct;
       foot = `<div class="verdict">${ok ? 'Risposta esatta! 🎉' : (Q.pick == null ? 'Tempo scaduto! ⏰' : 'Risposta sbagliata')}</div>
@@ -218,11 +222,11 @@ const VIEWS = {
       <button class="linkbtn" data-act="flag">⚑ Segnala questa domanda</button>`;
     }
     return `<div class="qscreen" style="--cc:var(--${c.id})">
-      <div class="qhead">${icon(c.id)}<div class="grow"><b>${esc(c.name)}</b><small>Domanda per ${esc(p.name)} · ${esc(bandLabel(Q.q.b))}</small></div>${Q.final ? '<span class="badge">FINALE</span>' : ''}</div>
-      <div class="qtext">${esc(Q.q.q)}</div>
-      <div class="answers">${ans}</div>
-      <div class="timer ${ph === 'running' && left <= 3 ? 'hot' : ''}"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="${R}" stroke="rgba(255,255,255,.25)" stroke-width="9" fill="none"/>
-        <circle cx="50" cy="50" r="${R}" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - frac)}"/></svg><span class="tnum">${Math.ceil(left)}</span></div>
+      <div class="qhead">${avatar(p)}<div class="grow"><b>${esc(p.name)}</b><small>${Q.final ? '<span class="badge">FINALE</span>' : ''}${icon(c.id)}<span>${esc(c.name)} · ${esc(bandLabel(Q.q.b))}</span></small></div>
+        <div class="timer ${off ? 'off' : ''} ${ph === 'running' && left <= 10 ? 'big' : ''} ${ph === 'running' && left <= 3 ? 'hot' : ''}"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="${R}" stroke="rgba(255,255,255,.25)" stroke-width="9" fill="none"/>
+        <circle cx="50" cy="50" r="${R}" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - frac)}"/></svg><span class="tnum">${Math.ceil(off ? total : left)}</span></div></div>
+      <div class="qmid"><div class="qtext">${esc(Q.q.q)}</div>
+      <div class="answers">${ans}</div></div>
       <div class="qfoot">${foot}</div></div>`;
   },
   win(){
@@ -254,11 +258,13 @@ const VIEWS = {
     </div>
     <div class="panel"><h3>Suoni</h3>${sw('sound', 'Effetti sonori')}${sw('vibrate', 'Vibrazione (Android)')}</div>
     <div class="panel"><h3>Domande</h3>
-      <p class="muted">${QB.length} domande caricate · ${S.used.size} già uscite · ${S.flagged.length} segnalate</p>
+      <p class="muted">${QB.length} domande caricate · ${S.used.size} già ${S.used.size === 1 ? 'uscita' : 'uscite'} · ${S.flagged.length} segnalate</p>
       <button class="btn ghost small" data-act="resetUsed">Rimetti in gioco tutte le domande</button>
-      <label class="btn ghost small" style="text-align:center">📥 Importa pacchetto (.json)<input type="file" accept=".json,application/json" hidden data-file="pack"></label>
-      <div class="field"><span class="muted">Indirizzo pacchetti online</span><input data-set="packUrl" value="${esc(st.packUrl)}" placeholder="https://…/questions/index.json"></div>
       <button class="btn ghost small" data-act="updateOnline">🔄 Aggiorna domande da internet</button>
+      <details class="adv"><summary>Avanzate</summary>
+        <label class="btn ghost small" style="text-align:center">📥 Importa pacchetto (.json)<input type="file" accept=".json,application/json" hidden data-file="pack"></label>
+        <div class="field"><span class="muted">Indirizzo pacchetti online</span><input data-set="packUrl" value="${esc(st.packUrl)}" placeholder="https://…/questions/index.json"></div>
+      </details>
     </div>
     <div class="panel"><h3>Domande segnalate</h3>
       <p class="muted">Copia l'elenco e incollalo in una chat del progetto per farle correggere.</p>
@@ -270,7 +276,7 @@ const VIEWS = {
       <button class="btn ghost small" data-act="backup">Copia backup giocatori e statistiche</button>
       <button class="btn ghost small" data-act="importBackup">Importa backup</button>
     </div>
-    <p class="muted" style="text-align:center">Quizzers di famiglia · v0.6</p>`;
+    <p class="muted" style="text-align:center">Quizzers di famiglia · v0.7</p>`;
   }
 };
 
@@ -298,7 +304,7 @@ function startTimer(){
     }
     if (Q.left <= 0) { stopTimer(); sfx.end(); finish(null); return; }
     const num = app.querySelector('.timer .tnum'), ring = app.querySelectorAll('.timer circle')[1];
-    if (num) { num.textContent = s; app.querySelector('.timer').classList.toggle('hot', s <= 3);
+    if (num) { num.textContent = s; const tm = app.querySelector('.timer'); tm.classList.toggle('hot', s <= 3); tm.classList.toggle('big', s <= 10);
       const C = 2 * Math.PI * 42; ring.setAttribute('stroke-dashoffset', C * (1 - Q.left / Q.time)); }
   }, 100);
 }
@@ -389,6 +395,7 @@ const ACT = {
   rematch(){ tmp.order = [...tmp.lastOrder]; ACT.start(); },
   menu(){ sheet(`<h2>Partita in corso</h2>
       <button class="btn block" data-act="closeSheet">Continua a giocare</button>
+      <button class="btn ghost block" data-act="passAsk">Passa il turno</button>
       <button class="btn ghost block" data-act="pauseHome">Torna alla home (la partita resta salvata)</button>
       <button class="btn ghost block" data-act="endGame">Termina la partita</button>`); },
   pauseHome(){ closeSheet(); go('home'); },
@@ -405,7 +412,10 @@ const ACT = {
     setTimeout(() => finish(Q.pick), 2200);
   },
   next(){ nextTurn(); },
-  pass(){ nextTurn(); },
+  passAsk(){ sheet(`<h2>Passare il turno di ${esc(curP().name)}?</h2>
+      <button class="btn block" data-act="pass">Sì, passa il turno</button>
+      <button class="btn ghost block" data-act="closeSheet">Annulla</button>`); },
+  pass(){ closeSheet(); nextTurn(); },
   win(){
     const p = curP(); p.stats.wins++; tmp.winner = p.id; tmp.lastOrder = [...S.game.order];
     S.game = null; save(); go('win');
