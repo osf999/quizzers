@@ -16,7 +16,7 @@ capacitor.config.json  impacchettamento Android (Capacitor 7)
 ```
 Ogni push su `main` che tocca `www/` aggiorna il sito e genera un nuovo APK firmato.
 
-Formato delle domande, architettura del codice e diario degli sviluppi: vedi il documento di lavoro `DEVLOG.md` nel progetto Claude "Quizzers" (copia in `docs/DEVLOG.md`).
+Formato delle domande, architettura del codice e diario degli sviluppi: vedi il documento di lavoro `DEVLOG.md` nel progetto Claude "Quizzers".
 
 ## Firma dell'APK
 Secret del repository: `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`. Usare sempre la stessa chiave, altrimenti gli aggiornamenti richiedono di disinstallare l'app (e si perdono giocatori e statistiche).
