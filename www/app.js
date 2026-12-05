@@ -276,7 +276,7 @@ const VIEWS = {
       <button class="btn ghost small" data-act="backup">Copia backup giocatori e statistiche</button>
       <button class="btn ghost small" data-act="importBackup">Importa backup</button>
     </div>
-    <p class="muted" style="text-align:center">Quizzers di famiglia · v0.7</p>`;
+    <p class="muted" style="text-align:center">Quizzers di famiglia · v0.7.1</p>`;
   }
 };
 

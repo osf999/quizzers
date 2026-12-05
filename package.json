@@ -1,6 +1,6 @@
 {
   "name": "quizzers-di-famiglia",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "private": true,
   "description": "Quizzers di famiglia: app di domande e risposte per il gioco da tavolo, uso personale",
   "scripts": {

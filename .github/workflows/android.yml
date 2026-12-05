@@ -29,7 +29,7 @@ jobs:
       - name: Numero di versione
         run: |
           VC=$((100 + ${{ github.run_number }}))
-          VN="0.6.${{ github.run_number }}"
+          VN="$(node -p "require('./package.json').version.split('.').slice(0,2).join('.')").${{ github.run_number }}"
           sed -i "s/versionCode [0-9]*/versionCode $VC/; s/versionName \"[^\"]*\"/versionName \"$VN\"/" android/app/build.gradle
           echo "VN=$VN" >> $GITHUB_ENV
       - name: Compila
