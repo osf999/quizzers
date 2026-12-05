@@ -1,0 +1,966 @@
+{
+ "pack": "p01-LOGICA",
+ "version": 1,
+ "questions": [
+  {
+   "id": "p01-log-2-001",
+   "c": "logica",
+   "b": 2,
+   "q": "Quanto fa 15 × 4?",
+   "a": [
+    "45",
+    "65",
+    "60"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-log-2-002",
+   "c": "logica",
+   "b": 2,
+   "q": "Quanto fanno i tre quarti di 80?",
+   "a": [
+    "60",
+    "40",
+    "64"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-2-003",
+   "c": "logica",
+   "b": 2,
+   "q": "Quanti gradi misura un angolo piatto?",
+   "a": [
+    "90",
+    "180",
+    "360"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-2-004",
+   "c": "logica",
+   "b": 2,
+   "q": "Qual è il perimetro di un quadrato con il lato di 7 cm?",
+   "a": [
+    "28 cm",
+    "14 cm",
+    "49 cm"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-2-005",
+   "c": "logica",
+   "b": 2,
+   "q": "Qual è l'area di un rettangolo di 6 cm per 9 cm?",
+   "a": [
+    "30 cm²",
+    "54 cm²",
+    "15 cm²"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-2-006",
+   "c": "logica",
+   "b": 2,
+   "q": "Completa la serie: 3, 6, 12, 24, …",
+   "a": [
+    "36",
+    "30",
+    "48"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-log-2-007",
+   "c": "logica",
+   "b": 2,
+   "q": "Quale di queste frazioni è equivalente a 1/2?",
+   "a": [
+    "2/6",
+    "4/8",
+    "3/9"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-2-008",
+   "c": "logica",
+   "b": 2,
+   "q": "Quanto fa 1000 diviso 8?",
+   "a": [
+    "100",
+    "125",
+    "150"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-2-009",
+   "c": "logica",
+   "b": 2,
+   "q": "Quale di questi numeri è multiplo sia di 3 sia di 5?",
+   "a": [
+    "25",
+    "33",
+    "45"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-log-2-010",
+   "c": "logica",
+   "b": 2,
+   "q": "Quanto fa 2,5 + 3,7?",
+   "a": [
+    "5,2",
+    "6,2",
+    "6,12"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-2-011",
+   "c": "logica",
+   "b": 2,
+   "q": "Un treno parte alle 14:45 e viaggia per 50 minuti. A che ora arriva?",
+   "a": [
+    "15:25",
+    "15:35",
+    "16:05"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-2-012",
+   "c": "logica",
+   "b": 2,
+   "q": "Quanti secondi ci sono in 3 minuti?",
+   "a": [
+    "180",
+    "120",
+    "300"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-2-013",
+   "c": "logica",
+   "b": 2,
+   "q": "Qual è il più piccolo numero divisibile sia per 4 sia per 6?",
+   "a": [
+    "12",
+    "24",
+    "10"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-2-014",
+   "c": "logica",
+   "b": 2,
+   "q": "Quanti vertici ha un cubo?",
+   "a": [
+    "6",
+    "12",
+    "8"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-log-2-015",
+   "c": "logica",
+   "b": 2,
+   "q": "Se 4 quaderni costano 10 €, quanto costano 6 quaderni dello stesso tipo?",
+   "a": [
+    "12 €",
+    "20 €",
+    "15 €"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-log-2-016",
+   "c": "logica",
+   "b": 2,
+   "q": "Quale di questi numeri è un quadrato perfetto?",
+   "a": [
+    "121",
+    "111",
+    "131"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-2-017",
+   "c": "logica",
+   "b": 2,
+   "q": "Quanto fa −5 + 8?",
+   "a": [
+    "−3",
+    "13",
+    "3"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-log-2-018",
+   "c": "logica",
+   "b": 2,
+   "q": "Anna ha il doppio degli anni di Luca. Luca ha 7 anni. Quanti anni ha Anna?",
+   "a": [
+    "9",
+    "14",
+    "21"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-2-019",
+   "c": "logica",
+   "b": 2,
+   "q": "Completa la serie: 1, 4, 9, 16, …",
+   "a": [
+    "25",
+    "20",
+    "24"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-2-020",
+   "c": "logica",
+   "b": 2,
+   "q": "Quanto misura la somma degli angoli interni di un quadrilatero?",
+   "a": [
+    "360°",
+    "180°",
+    "270°"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-3-001",
+   "c": "logica",
+   "b": 3,
+   "q": "Se 2x + 5 = 17, quanto vale x?",
+   "a": [
+    "6",
+    "5",
+    "7"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-3-002",
+   "c": "logica",
+   "b": 3,
+   "q": "Quanto fa il 15% di 200?",
+   "a": [
+    "15",
+    "30",
+    "25"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-3-003",
+   "c": "logica",
+   "b": 3,
+   "q": "Qual è l'area di un triangolo con base 10 cm e altezza 6 cm?",
+   "a": [
+    "60 cm²",
+    "16 cm²",
+    "30 cm²"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-log-3-004",
+   "c": "logica",
+   "b": 3,
+   "q": "Quanto fa (−3) × (−4)?",
+   "a": [
+    "−12",
+    "12",
+    "7"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-3-005",
+   "c": "logica",
+   "b": 3,
+   "q": "Completa la serie: 2, 3, 5, 7, 11, …",
+   "a": [
+    "13",
+    "12",
+    "15"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-3-006",
+   "c": "logica",
+   "b": 3,
+   "q": "Quanti numeri primi ci sono tra 20 e 40?",
+   "a": [
+    "3",
+    "5",
+    "4"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-log-3-007",
+   "c": "logica",
+   "b": 3,
+   "q": "Quanto vale 3² + 4²?",
+   "a": [
+    "49",
+    "25",
+    "14"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-3-008",
+   "c": "logica",
+   "b": 3,
+   "q": "Un triangolo rettangolo ha i cateti di 6 cm e 8 cm. Quanto misura l'ipotenusa?",
+   "a": [
+    "14 cm",
+    "12 cm",
+    "10 cm"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-log-3-009",
+   "c": "logica",
+   "b": 3,
+   "q": "Quanto fa 0,2 × 0,3?",
+   "a": [
+    "0,06",
+    "0,6",
+    "0,5"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-3-010",
+   "c": "logica",
+   "b": 3,
+   "q": "Un'auto viaggia a 60 km/h. Quanti chilometri percorre in 45 minuti?",
+   "a": [
+    "45",
+    "40",
+    "50"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-3-011",
+   "c": "logica",
+   "b": 3,
+   "q": "In quanti modi diversi si possono ordinare le quattro lettere della parola SOLE?",
+   "a": [
+    "12",
+    "24",
+    "16"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-3-012",
+   "c": "logica",
+   "b": 3,
+   "q": "Qual è la media aritmetica di 4, 8 e 12?",
+   "a": [
+    "8",
+    "7",
+    "9"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-3-013",
+   "c": "logica",
+   "b": 3,
+   "q": "Qual è il massimo comun divisore di 18 e 24?",
+   "a": [
+    "3",
+    "12",
+    "6"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-log-3-014",
+   "c": "logica",
+   "b": 3,
+   "q": "Quanti spigoli ha un cubo?",
+   "a": [
+    "12",
+    "8",
+    "6"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-3-015",
+   "c": "logica",
+   "b": 3,
+   "q": "Lanci una moneta due volte. Qual è la probabilità di ottenere due volte testa?",
+   "a": [
+    "1/2",
+    "1/3",
+    "1/4"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-log-3-016",
+   "c": "logica",
+   "b": 3,
+   "q": "Quale di queste frazioni è la più grande?",
+   "a": [
+    "2/3",
+    "3/4",
+    "5/8"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-3-017",
+   "c": "logica",
+   "b": 3,
+   "q": "Un libro scontato del 20% costa 24 €. Quanto costava prima dello sconto?",
+   "a": [
+    "28,80 €",
+    "26 €",
+    "30 €"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-log-3-018",
+   "c": "logica",
+   "b": 3,
+   "q": "Quanto fa 2³ × 2⁴?",
+   "a": [
+    "128",
+    "64",
+    "48"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-3-019",
+   "c": "logica",
+   "b": 3,
+   "q": "Quale di questi numeri è divisibile per 9?",
+   "a": [
+    "731",
+    "729",
+    "735"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-3-020",
+   "c": "logica",
+   "b": 3,
+   "q": "In una classe di 25 alunni il 60% sono femmine. Quanti sono i maschi?",
+   "a": [
+    "15",
+    "10",
+    "12"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-4-001",
+   "c": "logica",
+   "b": 4,
+   "q": "Quali sono le soluzioni dell'equazione x² = 49?",
+   "a": [
+    "Solo 7",
+    "49 e −49",
+    "7 e −7"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-log-4-002",
+   "c": "logica",
+   "b": 4,
+   "q": "Quanto vale il logaritmo in base 10 di 1000?",
+   "a": [
+    "3",
+    "10",
+    "100"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-4-003",
+   "c": "logica",
+   "b": 4,
+   "q": "Quanto fa la somma 1 + 2 + 3 + … + 10?",
+   "a": [
+    "55",
+    "50",
+    "45"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-4-004",
+   "c": "logica",
+   "b": 4,
+   "q": "Quante diagonali ha un ottagono?",
+   "a": [
+    "16",
+    "20",
+    "24"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-4-005",
+   "c": "logica",
+   "b": 4,
+   "q": "Quanto vale il seno di 30°?",
+   "a": [
+    "√3/2",
+    "1/2",
+    "1"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-4-006",
+   "c": "logica",
+   "b": 4,
+   "q": "Qual è il coefficiente angolare della retta y = 3x − 2?",
+   "a": [
+    "3",
+    "−2",
+    "2"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-4-007",
+   "c": "logica",
+   "b": 4,
+   "q": "In quanti modi si possono scegliere 2 persone da un gruppo di 5?",
+   "a": [
+    "20",
+    "10",
+    "25"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-4-008",
+   "c": "logica",
+   "b": 4,
+   "q": "Lanciando un dado a sei facce, qual è la probabilità di ottenere un numero primo?",
+   "a": [
+    "1/3",
+    "2/3",
+    "1/2"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-log-4-009",
+   "c": "logica",
+   "b": 4,
+   "q": "Quanto vale (a + b)² se a = 2 e b = 3?",
+   "a": [
+    "13",
+    "25",
+    "10"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-4-010",
+   "c": "logica",
+   "b": 4,
+   "q": "Qual è la soluzione di 3x − 7 = 2x + 5?",
+   "a": [
+    "2",
+    "−12",
+    "12"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-log-4-011",
+   "c": "logica",
+   "b": 4,
+   "q": "Quanto fa √144 + √25?",
+   "a": [
+    "17",
+    "13",
+    "169"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-4-012",
+   "c": "logica",
+   "b": 4,
+   "q": "Come si scrive 0,125 sotto forma di frazione?",
+   "a": [
+    "1/8",
+    "1/5",
+    "1/12"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-4-013",
+   "c": "logica",
+   "b": 4,
+   "q": "Il 12% di un numero è 30. Qual è il numero?",
+   "a": [
+    "360",
+    "250",
+    "25"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-4-014",
+   "c": "logica",
+   "b": 4,
+   "q": "Quanto misura la somma degli angoli interni di un pentagono?",
+   "a": [
+    "360°",
+    "540°",
+    "720°"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-4-015",
+   "c": "logica",
+   "b": 4,
+   "q": "Completa la serie: 1, 3, 7, 15, 31, …",
+   "a": [
+    "47",
+    "62",
+    "63"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-log-4-016",
+   "c": "logica",
+   "b": 4,
+   "q": "Qual è il resto della divisione di 100 per 7?",
+   "a": [
+    "1",
+    "4",
+    "2"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-log-4-017",
+   "c": "logica",
+   "b": 4,
+   "q": "Un'urna contiene 3 palline rosse e 2 blu. Qual è la probabilità di estrarre una pallina blu?",
+   "a": [
+    "1/2",
+    "2/5",
+    "3/5"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-4-018",
+   "c": "logica",
+   "b": 4,
+   "q": "Quanto fa 5! diviso 3!?",
+   "a": [
+    "40",
+    "10",
+    "20"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-log-4-019",
+   "c": "logica",
+   "b": 4,
+   "q": "Se f(x) = 2x² − 3, quanto vale f(3)?",
+   "a": [
+    "15",
+    "9",
+    "21"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-4-020",
+   "c": "logica",
+   "b": 4,
+   "q": "Con quanti zeri termina il numero 10! (dieci fattoriale)?",
+   "a": [
+    "2",
+    "1",
+    "3"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-5-001",
+   "c": "logica",
+   "b": 5,
+   "q": "In una gara superi il corridore che è secondo. In che posizione ti trovi ora?",
+   "a": [
+    "Prima",
+    "Seconda",
+    "Terza"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-5-002",
+   "c": "logica",
+   "b": 5,
+   "q": "Un contadino ha 17 pecore e tutte tranne 9 muoiono. Quante gliene restano?",
+   "a": [
+    "9",
+    "8",
+    "0"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-5-003",
+   "c": "logica",
+   "b": 5,
+   "q": "Quanti mesi dell'anno hanno almeno 28 giorni?",
+   "a": [
+    "Uno",
+    "Sette",
+    "Dodici"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-log-5-004",
+   "c": "logica",
+   "b": 5,
+   "q": "Un mattone pesa 1 kg più mezzo mattone. Quanto pesa un mattone intero?",
+   "a": [
+    "2 kg",
+    "1,5 kg",
+    "1 kg"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-5-005",
+   "c": "logica",
+   "b": 5,
+   "q": "Una ninfea raddoppia ogni giorno e ricopre tutto il lago in 48 giorni. In quanti giorni ne ricopre la metà?",
+   "a": [
+    "47",
+    "24",
+    "46"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-5-006",
+   "c": "logica",
+   "b": 5,
+   "q": "Tutti i cani sono mammiferi e nessun mammifero è un rettile. Quale conclusione è necessariamente vera?",
+   "a": [
+    "Tutti i rettili sono cani",
+    "Alcuni mammiferi sono rettili",
+    "Nessun cane è un rettile"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-log-5-007",
+   "c": "logica",
+   "b": 5,
+   "q": "Quante volte compare la cifra 9 scrivendo tutti i numeri da 1 a 100?",
+   "a": [
+    "20",
+    "19",
+    "21"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-5-008",
+   "c": "logica",
+   "b": 5,
+   "q": "Quante partite si giocano in un torneo a eliminazione diretta con 16 squadre?",
+   "a": [
+    "16",
+    "8",
+    "15"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-log-5-009",
+   "c": "logica",
+   "b": 5,
+   "q": "Quanto fa 1 + 2 + 3 + … + 100?",
+   "a": [
+    "5000",
+    "5100",
+    "5050"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-log-5-010",
+   "c": "logica",
+   "b": 5,
+   "q": "Se oggi è giovedì, che giorno sarà tra 100 giorni?",
+   "a": [
+    "Sabato",
+    "Venerdì",
+    "Domenica"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-5-011",
+   "c": "logica",
+   "b": 5,
+   "q": "Alle 3:00 in punto, quanti gradi formano tra loro le lancette dell'orologio?",
+   "a": [
+    "60°",
+    "90°",
+    "180°"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-5-012",
+   "c": "logica",
+   "b": 5,
+   "q": "Lanciando due monete, qual è la probabilità di ottenere almeno una testa?",
+   "a": [
+    "3/4",
+    "1/2",
+    "2/3"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-5-013",
+   "c": "logica",
+   "b": 5,
+   "q": "Completa la serie: 2, 6, 12, 20, 30, …",
+   "a": [
+    "40",
+    "42",
+    "36"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-5-014",
+   "c": "logica",
+   "b": 5,
+   "q": "Quante cifre ha il numero 2 elevato alla 20?",
+   "a": [
+    "6",
+    "7",
+    "8"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-5-015",
+   "c": "logica",
+   "b": 5,
+   "q": "A è più veloce di B, C è più lento di B, D è più veloce di A. Chi è il più lento?",
+   "a": [
+    "C",
+    "B",
+    "A"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-log-5-016",
+   "c": "logica",
+   "b": 5,
+   "q": "In un cassetto, al buio, ci sono 10 calzini neri e 10 blu. Quanti ne devi prendere per essere certo di averne due dello stesso colore?",
+   "a": [
+    "2",
+    "3",
+    "11"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-5-017",
+   "c": "logica",
+   "b": 5,
+   "q": "Un padre ha 4 volte l'età del figlio e fra 20 anni avrà il doppio della sua età. Quanti anni ha oggi il figlio?",
+   "a": [
+    "8",
+    "10",
+    "12"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-5-018",
+   "c": "logica",
+   "b": 5,
+   "q": "Sei persone si stringono la mano una volta ciascuna con tutte le altre. Quante strette di mano ci sono?",
+   "a": [
+    "12",
+    "30",
+    "15"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-log-5-019",
+   "c": "logica",
+   "b": 5,
+   "q": "In un parcheggio ci sono 10 veicoli, tra auto e moto, con 32 ruote in tutto. Quante sono le moto?",
+   "a": [
+    "6",
+    "4",
+    "2"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-log-5-020",
+   "c": "logica",
+   "b": 5,
+   "q": "Quanto fa 7 + 7 ÷ 7 + 7 × 7 − 7?",
+   "a": [
+    "49",
+    "14",
+    "50"
+   ],
+   "k": 2
+  }
+ ]
+}

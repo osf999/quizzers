@@ -1,0 +1,1446 @@
+{
+ "pack": "base",
+ "version": 1,
+ "questions": [
+  {
+   "id": "base-log-2-001",
+   "c": "logica",
+   "b": 2,
+   "q": "Quanto fa la metà di 150?",
+   "a": [
+    "75",
+    "70",
+    "85"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-log-2-002",
+   "c": "logica",
+   "b": 2,
+   "q": "Quanto fa 12 × 12?",
+   "a": [
+    "124",
+    "144",
+    "132"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-log-2-003",
+   "c": "logica",
+   "b": 2,
+   "q": "Quanti gradi misura un angolo retto?",
+   "a": [
+    "45",
+    "90",
+    "180"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-log-2-004",
+   "c": "logica",
+   "b": 2,
+   "q": "Completa la serie: 2, 4, 8, 16, …",
+   "a": [
+    "24",
+    "32",
+    "30"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-log-2-005",
+   "c": "logica",
+   "b": 2,
+   "q": "Quale di questi è un numero primo?",
+   "a": [
+    "21",
+    "27",
+    "23"
+   ],
+   "k": 2
+  },
+  {
+   "id": "base-log-3-001",
+   "c": "logica",
+   "b": 3,
+   "q": "Qual è la radice quadrata di 81?",
+   "a": [
+    "8",
+    "9",
+    "7"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-log-3-002",
+   "c": "logica",
+   "b": 3,
+   "q": "Quanto è il 25% di 80?",
+   "a": [
+    "20",
+    "25",
+    "16"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-log-3-003",
+   "c": "logica",
+   "b": 3,
+   "q": "Quanto fa la somma degli angoli interni di un triangolo?",
+   "a": [
+    "180 gradi",
+    "360 gradi",
+    "90 gradi"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-log-3-004",
+   "c": "logica",
+   "b": 3,
+   "q": "Se 3x = 21, quanto vale x?",
+   "a": [
+    "6",
+    "7",
+    "8"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-log-3-005",
+   "c": "logica",
+   "b": 3,
+   "q": "Completa la serie: 1, 1, 2, 3, 5, 8, …",
+   "a": [
+    "11",
+    "13",
+    "12"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-log-4-001",
+   "c": "logica",
+   "b": 4,
+   "q": "Quanto fa 2 elevato alla decima?",
+   "a": [
+    "1024",
+    "1000",
+    "512"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-log-4-002",
+   "c": "logica",
+   "b": 4,
+   "q": "Qual è l'area di un cerchio di raggio 2?",
+   "a": [
+    "2π",
+    "4π",
+    "8π"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-log-4-003",
+   "c": "logica",
+   "b": 4,
+   "q": "Quante diagonali ha un esagono?",
+   "a": [
+    "6",
+    "9",
+    "12"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-log-4-004",
+   "c": "logica",
+   "b": 4,
+   "q": "Un prodotto da 80 € è scontato del 25%: quanto lo paghi?",
+   "a": [
+    "55 €",
+    "60 €",
+    "65 €"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-log-4-005",
+   "c": "logica",
+   "b": 4,
+   "q": "Quanto vale 0! (zero fattoriale)?",
+   "a": [
+    "0",
+    "1",
+    "Non esiste"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-log-5-001",
+   "c": "logica",
+   "b": 5,
+   "q": "Mazza e palla costano 1,10 € in tutto e la mazza costa 1 € più della palla. Quanto costa la palla?",
+   "a": [
+    "10 centesimi",
+    "5 centesimi",
+    "1 centesimo"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-log-5-002",
+   "c": "logica",
+   "b": 5,
+   "q": "Quanti numeri primi ci sono tra 1 e 20?",
+   "a": [
+    "7",
+    "8",
+    "9"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-log-5-003",
+   "c": "logica",
+   "b": 5,
+   "q": "In una stanza ci sono 23 persone: la probabilità che due compiano gli anni lo stesso giorno è circa…",
+   "a": [
+    "Il 6%",
+    "Il 25%",
+    "Il 50%"
+   ],
+   "k": 2
+  },
+  {
+   "id": "base-log-5-004",
+   "c": "logica",
+   "b": 5,
+   "q": "Quanto fa 15 × 15?",
+   "a": [
+    "215",
+    "225",
+    "235"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-log-5-005",
+   "c": "logica",
+   "b": 5,
+   "q": "Se 5 macchine fanno 5 pezzi in 5 minuti, quanto impiegano 100 macchine per fare 100 pezzi?",
+   "a": [
+    "5 minuti",
+    "100 minuti",
+    "20 minuti"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-sci-2-001",
+   "c": "scienza",
+   "b": 2,
+   "q": "Quale organo pompa il sangue nel corpo?",
+   "a": [
+    "Il fegato",
+    "I polmoni",
+    "Il cuore"
+   ],
+   "k": 2
+  },
+  {
+   "id": "base-sci-2-002",
+   "c": "scienza",
+   "b": 2,
+   "q": "A quanti gradi bolle l'acqua al livello del mare?",
+   "a": [
+    "90 °C",
+    "100 °C",
+    "120 °C"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-sci-2-003",
+   "c": "scienza",
+   "b": 2,
+   "q": "Quale gas assorbono le piante per fare la fotosintesi?",
+   "a": [
+    "Anidride carbonica",
+    "Ossigeno",
+    "Azoto"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-sci-2-004",
+   "c": "scienza",
+   "b": 2,
+   "q": "Qual è il pianeta più grande del Sistema Solare?",
+   "a": [
+    "Saturno",
+    "Giove",
+    "Nettuno"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-sci-2-005",
+   "c": "scienza",
+   "b": 2,
+   "q": "Il pipistrello è…",
+   "a": [
+    "Un uccello",
+    "Un mammifero",
+    "Un rettile"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-sci-3-001",
+   "c": "scienza",
+   "b": 3,
+   "q": "Qual è la formula chimica dell'acqua?",
+   "a": [
+    "H2O",
+    "CO2",
+    "O2"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-sci-3-002",
+   "c": "scienza",
+   "b": 3,
+   "q": "Quante ossa ha circa il corpo di un adulto?",
+   "a": [
+    "106",
+    "206",
+    "306"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-sci-3-003",
+   "c": "scienza",
+   "b": 3,
+   "q": "Qual è il pianeta più vicino al Sole?",
+   "a": [
+    "Mercurio",
+    "Venere",
+    "Marte"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-sci-3-004",
+   "c": "scienza",
+   "b": 3,
+   "q": "In quale parte della cellula si trova il DNA?",
+   "a": [
+    "Nel nucleo",
+    "Nella membrana",
+    "Nel citoplasma"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-sci-3-005",
+   "c": "scienza",
+   "b": 3,
+   "q": "Qual è l'animale terrestre più veloce?",
+   "a": [
+    "Il leone",
+    "Il ghepardo",
+    "L'antilope"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-sci-4-001",
+   "c": "scienza",
+   "b": 4,
+   "q": "Qual è il simbolo chimico dell'oro?",
+   "a": [
+    "Au",
+    "Ag",
+    "Or"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-sci-4-002",
+   "c": "scienza",
+   "b": 4,
+   "q": "Chi formulò la teoria della relatività?",
+   "a": [
+    "Isaac Newton",
+    "Albert Einstein",
+    "Galileo Galilei"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-sci-4-003",
+   "c": "scienza",
+   "b": 4,
+   "q": "Quanti cromosomi ha una cellula umana non sessuale?",
+   "a": [
+    "23",
+    "46",
+    "48"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-sci-4-004",
+   "c": "scienza",
+   "b": 4,
+   "q": "A che velocità viaggia circa la luce nel vuoto?",
+   "a": [
+    "300.000 km/s",
+    "30.000 km/s",
+    "3.000.000 km/s"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-sci-4-005",
+   "c": "scienza",
+   "b": 4,
+   "q": "Come si chiama la divisione di una cellula in due cellule identiche?",
+   "a": [
+    "Meiosi",
+    "Mitosi",
+    "Osmosi"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-sci-5-001",
+   "c": "scienza",
+   "b": 5,
+   "q": "Qual è l'elemento più abbondante nell'universo?",
+   "a": [
+    "Elio",
+    "Idrogeno",
+    "Ossigeno"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-sci-5-002",
+   "c": "scienza",
+   "b": 5,
+   "q": "Chi guidò il gruppo che nel 1942 a Chicago realizzò il primo reattore nucleare?",
+   "a": [
+    "Enrico Fermi",
+    "Ettore Majorana",
+    "Guglielmo Marconi"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-sci-5-003",
+   "c": "scienza",
+   "b": 5,
+   "q": "Qual è l'unità di misura della resistenza elettrica?",
+   "a": [
+    "Volt",
+    "Ohm",
+    "Ampere"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-sci-5-004",
+   "c": "scienza",
+   "b": 5,
+   "q": "Quale vitamina produce la pelle esposta al sole?",
+   "a": [
+    "Vitamina C",
+    "Vitamina D",
+    "Vitamina B12"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-sci-5-005",
+   "c": "scienza",
+   "b": 5,
+   "q": "Qual è l'osso più lungo del corpo umano?",
+   "a": [
+    "La tibia",
+    "L'omero",
+    "Il femore"
+   ],
+   "k": 2
+  },
+  {
+   "id": "base-int-2-001",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "Quale mago frequenta la scuola di Hogwarts?",
+   "a": [
+    "Harry Potter",
+    "Gandalf",
+    "Merlino"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-int-2-002",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "Come si chiama il pesce pagliaccio che si perde nell'oceano in un film Pixar?",
+   "a": [
+    "Nemo",
+    "Dory",
+    "Marlin"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-int-2-003",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "In Minecraft, quale creatura verde esplode quando ti si avvicina?",
+   "a": [
+    "Lo zombie",
+    "Il Creeper",
+    "L'Enderman"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-int-2-004",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "In quale città vivono i Simpson?",
+   "a": [
+    "Springfield",
+    "Shelbyville",
+    "Quahog"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-int-2-005",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "Chi è il protagonista dei videogiochi 'The Legend of Zelda'?",
+   "a": [
+    "Zelda",
+    "Link",
+    "Ganon"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-int-3-001",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "Quale famoso festival musicale si tiene ogni anno a Sanremo?",
+   "a": [
+    "Il Festival della Canzone Italiana",
+    "Umbria Jazz",
+    "Il Festivalbar"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-int-3-002",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "Quale supereroe diventa un gigante verde quando si arrabbia?",
+   "a": [
+    "Hulk",
+    "Thor",
+    "Iron Man"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-int-3-003",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "In quale saga compaiono i Jedi e la Forza?",
+   "a": [
+    "Star Trek",
+    "Star Wars",
+    "Il Signore degli Anelli"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-int-3-004",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "Quale app è famosa per i video brevi verticali con musica?",
+   "a": [
+    "TikTok",
+    "Wikipedia",
+    "LinkedIn"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-int-3-005",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "Chi ha scritto i libri di Harry Potter?",
+   "a": [
+    "J.K. Rowling",
+    "J.R.R. Tolkien",
+    "Roald Dahl"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-int-4-001",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "Quale gruppo di Liverpool è diventato famoso negli anni Sessanta?",
+   "a": [
+    "I Queen",
+    "I Beatles",
+    "I Rolling Stones"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-int-4-002",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "Nel Signore degli Anelli, dove deve essere distrutto l'Unico Anello?",
+   "a": [
+    "Nel Monte Fato",
+    "A Gran Burrone",
+    "A Minas Tirith"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-int-4-003",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "Chi ha diretto il film 'Jurassic Park'?",
+   "a": [
+    "Steven Spielberg",
+    "George Lucas",
+    "James Cameron"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-int-4-004",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "Quale band italiana ha vinto l'Eurovision Song Contest 2021?",
+   "a": [
+    "Måneskin",
+    "Il Volo",
+    "Pinguini Tattici Nucleari"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-int-4-005",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "In quale serie TV i ragazzi di Hawkins affrontano il 'Sottosopra'?",
+   "a": [
+    "Stranger Things",
+    "Dark",
+    "Lost"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-int-5-001",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "Chi ha diretto e interpretato 'La vita è bella', premiato con l'Oscar?",
+   "a": [
+    "Roberto Benigni",
+    "Nanni Moretti",
+    "Giuseppe Tornatore"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-int-5-002",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "Chi ha composto la musica de 'Il buono, il brutto, il cattivo'?",
+   "a": [
+    "Ennio Morricone",
+    "Nino Rota",
+    "Riz Ortolani"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-int-5-003",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "In quale film di Fellini c'è la celebre scena nella Fontana di Trevi?",
+   "a": [
+    "La dolce vita",
+    "Amarcord",
+    "8½"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-int-5-004",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "In che anno uscì al cinema il primo film di 'Star Wars'?",
+   "a": [
+    "1977",
+    "1983",
+    "1969"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-int-5-005",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "Chi interpretò Don Vito Corleone nel primo 'Il Padrino'?",
+   "a": [
+    "Al Pacino",
+    "Marlon Brando",
+    "Robert De Niro"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-spo-2-001",
+   "c": "sport",
+   "b": 2,
+   "q": "Ogni quanti anni si svolgono le Olimpiadi estive?",
+   "a": [
+    "Due",
+    "Quattro",
+    "Cinque"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-spo-2-002",
+   "c": "sport",
+   "b": 2,
+   "q": "Quanti cerchi ci sono nella bandiera olimpica?",
+   "a": [
+    "Quattro",
+    "Cinque",
+    "Sei"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-spo-2-003",
+   "c": "sport",
+   "b": 2,
+   "q": "Quanti punti vale un canestro tirato da oltre la linea dei tre punti?",
+   "a": [
+    "Due",
+    "Tre",
+    "Quattro"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-spo-2-004",
+   "c": "sport",
+   "b": 2,
+   "q": "In quale sport si segna una 'meta'?",
+   "a": [
+    "Rugby",
+    "Pallavolo",
+    "Baseball"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-spo-2-005",
+   "c": "sport",
+   "b": 2,
+   "q": "Quanto dura una partita di calcio senza recupero?",
+   "a": [
+    "60 minuti",
+    "90 minuti",
+    "120 minuti"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-spo-3-001",
+   "c": "sport",
+   "b": 3,
+   "q": "In quale città si trova lo stadio di San Siro?",
+   "a": [
+    "Roma",
+    "Torino",
+    "Milano"
+   ],
+   "k": 2
+  },
+  {
+   "id": "base-spo-3-002",
+   "c": "sport",
+   "b": 3,
+   "q": "Quanti set servono per vincere una partita di pallavolo?",
+   "a": [
+    "Due",
+    "Tre",
+    "Quattro"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-spo-3-003",
+   "c": "sport",
+   "b": 3,
+   "q": "Come si chiama la corsa di 42,195 km?",
+   "a": [
+    "Maratona",
+    "Mezzofondo",
+    "Staffetta"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-spo-3-004",
+   "c": "sport",
+   "b": 3,
+   "q": "Quale nazione ha vinto più Mondiali di calcio?",
+   "a": [
+    "Germania",
+    "Italia",
+    "Brasile"
+   ],
+   "k": 2
+  },
+  {
+   "id": "base-spo-3-005",
+   "c": "sport",
+   "b": 3,
+   "q": "Quale scuderia italiana di Formula 1 corre con le auto rosse?",
+   "a": [
+    "Ferrari",
+    "Maserati",
+    "Lamborghini"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-spo-4-001",
+   "c": "sport",
+   "b": 4,
+   "q": "In che anno l'Italia ha vinto il suo ultimo Mondiale di calcio?",
+   "a": [
+    "2002",
+    "2006",
+    "2010"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-spo-4-002",
+   "c": "sport",
+   "b": 4,
+   "q": "Quale tennista italiano ha vinto gli Australian Open 2024?",
+   "a": [
+    "Jannik Sinner",
+    "Matteo Berrettini",
+    "Lorenzo Musetti"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-spo-4-003",
+   "c": "sport",
+   "b": 4,
+   "q": "Quanti giocatori per squadra ci sono in campo nella pallavolo?",
+   "a": [
+    "Cinque",
+    "Sei",
+    "Sette"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-spo-4-004",
+   "c": "sport",
+   "b": 4,
+   "q": "In quale città si sono svolte le Olimpiadi estive del 2024?",
+   "a": [
+    "Londra",
+    "Parigi",
+    "Los Angeles"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-spo-4-005",
+   "c": "sport",
+   "b": 4,
+   "q": "Quale ciclista italiano era soprannominato 'il Pirata'?",
+   "a": [
+    "Marco Pantani",
+    "Fausto Coppi",
+    "Vincenzo Nibali"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-spo-5-001",
+   "c": "sport",
+   "b": 5,
+   "q": "Dove si sono svolte le Olimpiadi invernali del 2026?",
+   "a": [
+    "Torino e Sestriere",
+    "Milano e Cortina",
+    "Bormio e Livigno"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-spo-5-002",
+   "c": "sport",
+   "b": 5,
+   "q": "Quale ciclista è chiamato 'il Campionissimo'?",
+   "a": [
+    "Gino Bartali",
+    "Fausto Coppi",
+    "Felice Gimondi"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-spo-5-003",
+   "c": "sport",
+   "b": 5,
+   "q": "Quanti metri è lunga una piscina olimpionica?",
+   "a": [
+    "25",
+    "50",
+    "100"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-spo-5-004",
+   "c": "sport",
+   "b": 5,
+   "q": "In quale sport si gioca la Ryder Cup?",
+   "a": [
+    "Tennis",
+    "Golf",
+    "Vela"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-spo-5-005",
+   "c": "sport",
+   "b": 5,
+   "q": "Quante volte l'Italia ha vinto i Mondiali di calcio?",
+   "a": [
+    "Tre",
+    "Quattro",
+    "Cinque"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-mon-2-001",
+   "c": "mondo",
+   "b": 2,
+   "q": "Qual è la montagna più alta d'Italia?",
+   "a": [
+    "Il Monte Bianco",
+    "Il Cervino",
+    "Il Monte Rosa"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-mon-2-002",
+   "c": "mondo",
+   "b": 2,
+   "q": "Qual è la capitale della Francia?",
+   "a": [
+    "Lione",
+    "Parigi",
+    "Marsiglia"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-mon-2-003",
+   "c": "mondo",
+   "b": 2,
+   "q": "Qual è l'oceano più grande?",
+   "a": [
+    "L'Atlantico",
+    "L'Indiano",
+    "Il Pacifico"
+   ],
+   "k": 2
+  },
+  {
+   "id": "base-mon-2-004",
+   "c": "mondo",
+   "b": 2,
+   "q": "In quale città si trova il Colosseo?",
+   "a": [
+    "Roma",
+    "Verona",
+    "Firenze"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-mon-2-005",
+   "c": "mondo",
+   "b": 2,
+   "q": "Quante regioni ha l'Italia?",
+   "a": [
+    "18",
+    "20",
+    "22"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-mon-3-001",
+   "c": "mondo",
+   "b": 3,
+   "q": "Chi raggiunse l'America nel 1492?",
+   "a": [
+    "Amerigo Vespucci",
+    "Cristoforo Colombo",
+    "Marco Polo"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-mon-3-002",
+   "c": "mondo",
+   "b": 3,
+   "q": "Qual è il deserto caldo più grande del mondo?",
+   "a": [
+    "Il Gobi",
+    "Il Sahara",
+    "Il Kalahari"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-mon-3-003",
+   "c": "mondo",
+   "b": 3,
+   "q": "In che anno finì la Seconda guerra mondiale?",
+   "a": [
+    "1918",
+    "1945",
+    "1950"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-mon-3-004",
+   "c": "mondo",
+   "b": 3,
+   "q": "Qual è la capitale della Spagna?",
+   "a": [
+    "Barcellona",
+    "Madrid",
+    "Siviglia"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-mon-3-005",
+   "c": "mondo",
+   "b": 3,
+   "q": "Quale vulcano distrusse Pompei nel 79 d.C.?",
+   "a": [
+    "L'Etna",
+    "Il Vesuvio",
+    "Lo Stromboli"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-mon-4-001",
+   "c": "mondo",
+   "b": 4,
+   "q": "In che anno l'Italia è diventata una Repubblica?",
+   "a": [
+    "1861",
+    "1946",
+    "1948"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-mon-4-002",
+   "c": "mondo",
+   "b": 4,
+   "q": "Qual è lo stato più grande del mondo per superficie?",
+   "a": [
+    "Canada",
+    "Cina",
+    "Russia"
+   ],
+   "k": 2
+  },
+  {
+   "id": "base-mon-4-003",
+   "c": "mondo",
+   "b": 4,
+   "q": "Chi fu il primo imperatore romano?",
+   "a": [
+    "Giulio Cesare",
+    "Augusto",
+    "Nerone"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-mon-4-004",
+   "c": "mondo",
+   "b": 4,
+   "q": "In che anno cadde il Muro di Berlino?",
+   "a": [
+    "1989",
+    "1991",
+    "1985"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-mon-4-005",
+   "c": "mondo",
+   "b": 4,
+   "q": "Qual è la capitale del Giappone?",
+   "a": [
+    "Kyoto",
+    "Osaka",
+    "Tokyo"
+   ],
+   "k": 2
+  },
+  {
+   "id": "base-mon-5-001",
+   "c": "mondo",
+   "b": 5,
+   "q": "Qual è la capitale dell'Australia?",
+   "a": [
+    "Sydney",
+    "Canberra",
+    "Melbourne"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-mon-5-002",
+   "c": "mondo",
+   "b": 5,
+   "q": "In che anno fu proclamato il Regno d'Italia?",
+   "a": [
+    "1848",
+    "1861",
+    "1870"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-mon-5-003",
+   "c": "mondo",
+   "b": 5,
+   "q": "Qual è il lago più profondo del mondo?",
+   "a": [
+    "Il Bajkal",
+    "Il Tanganica",
+    "Il Lago Superiore"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-mon-5-004",
+   "c": "mondo",
+   "b": 5,
+   "q": "Quali trattati del 1957 fondarono la Comunità Economica Europea?",
+   "a": [
+    "Il Trattato di Maastricht",
+    "I Trattati di Roma",
+    "Il Trattato di Lisbona"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-mon-5-005",
+   "c": "mondo",
+   "b": 5,
+   "q": "Quale città era la capitale dell'Impero bizantino?",
+   "a": [
+    "Costantinopoli",
+    "Atene",
+    "Antiochia"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-art-2-001",
+   "c": "arte",
+   "b": 2,
+   "q": "Chi dipinse la Gioconda?",
+   "a": [
+    "Michelangelo",
+    "Leonardo da Vinci",
+    "Raffaello"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-art-2-002",
+   "c": "arte",
+   "b": 2,
+   "q": "Chi ha scritto la 'Divina Commedia'?",
+   "a": [
+    "Dante Alighieri",
+    "Francesco Petrarca",
+    "Giovanni Boccaccio"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-art-2-003",
+   "c": "arte",
+   "b": 2,
+   "q": "Quanti tasti ha di solito un pianoforte?",
+   "a": [
+    "52",
+    "88",
+    "100"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-art-2-004",
+   "c": "arte",
+   "b": 2,
+   "q": "Chi ha scritto 'Favole al telefono'?",
+   "a": [
+    "Gianni Rodari",
+    "Italo Calvino",
+    "Carlo Collodi"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-art-2-005",
+   "c": "arte",
+   "b": 2,
+   "q": "In quale città si trova la Torre pendente?",
+   "a": [
+    "Pisa",
+    "Bologna",
+    "Siena"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-art-3-001",
+   "c": "arte",
+   "b": 3,
+   "q": "Chi ha affrescato la volta della Cappella Sistina?",
+   "a": [
+    "Raffaello",
+    "Michelangelo",
+    "Caravaggio"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-art-3-002",
+   "c": "arte",
+   "b": 3,
+   "q": "Chi ha scritto 'I Promessi Sposi'?",
+   "a": [
+    "Alessandro Manzoni",
+    "Giacomo Leopardi",
+    "Giovanni Verga"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-art-3-003",
+   "c": "arte",
+   "b": 3,
+   "q": "Chi compose 'Le quattro stagioni'?",
+   "a": [
+    "Antonio Vivaldi",
+    "Giuseppe Verdi",
+    "Gioachino Rossini"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-art-3-004",
+   "c": "arte",
+   "b": 3,
+   "q": "Come si chiama la statua di una persona a cavallo?",
+   "a": [
+    "Statua equestre",
+    "Busto",
+    "Bassorilievo"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-art-3-005",
+   "c": "arte",
+   "b": 3,
+   "q": "Di che nazionalità era Pablo Picasso?",
+   "a": [
+    "Francese",
+    "Spagnola",
+    "Italiana"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-art-4-001",
+   "c": "arte",
+   "b": 4,
+   "q": "In quale opera di Verdi c'è il coro 'Va, pensiero'?",
+   "a": [
+    "Aida",
+    "Nabucco",
+    "La traviata"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-art-4-002",
+   "c": "arte",
+   "b": 4,
+   "q": "Chi ha scritto 'L'infinito'?",
+   "a": [
+    "Giacomo Leopardi",
+    "Ugo Foscolo",
+    "Giovanni Pascoli"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-art-4-003",
+   "c": "arte",
+   "b": 4,
+   "q": "A quale movimento artistico appartiene Claude Monet?",
+   "a": [
+    "Impressionismo",
+    "Cubismo",
+    "Futurismo"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-art-4-004",
+   "c": "arte",
+   "b": 4,
+   "q": "Chi ha scolpito il David della Galleria dell'Accademia di Firenze?",
+   "a": [
+    "Donatello",
+    "Michelangelo",
+    "Bernini"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-art-4-005",
+   "c": "arte",
+   "b": 4,
+   "q": "Chi ha scritto 'Romeo e Giulietta'?",
+   "a": [
+    "William Shakespeare",
+    "Charles Dickens",
+    "Molière"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-art-5-001",
+   "c": "arte",
+   "b": 5,
+   "q": "Chi ha dipinto 'Notte stellata'?",
+   "a": [
+    "Vincent van Gogh",
+    "Paul Gauguin",
+    "Claude Monet"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-art-5-002",
+   "c": "arte",
+   "b": 5,
+   "q": "Chi ha scritto 'Il nome della rosa'?",
+   "a": [
+    "Umberto Eco",
+    "Italo Calvino",
+    "Alberto Moravia"
+   ],
+   "k": 0
+  },
+  {
+   "id": "base-art-5-003",
+   "c": "arte",
+   "b": 5,
+   "q": "Chi compose l'opera 'Il barbiere di Siviglia' del 1816?",
+   "a": [
+    "Wolfgang Amadeus Mozart",
+    "Gioachino Rossini",
+    "Giacomo Puccini"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-art-5-004",
+   "c": "arte",
+   "b": 5,
+   "q": "In quale città si trova il Museo del Prado?",
+   "a": [
+    "Barcellona",
+    "Madrid",
+    "Lisbona"
+   ],
+   "k": 1
+  },
+  {
+   "id": "base-art-5-005",
+   "c": "arte",
+   "b": 5,
+   "q": "A quale movimento appartiene Umberto Boccioni?",
+   "a": [
+    "Futurismo",
+    "Surrealismo",
+    "Barocco"
+   ],
+   "k": 0
+  }
+ ]
+}

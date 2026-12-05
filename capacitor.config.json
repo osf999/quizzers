@@ -1,0 +1,7 @@
+{
+  "appId": "it.famiglia.quizzers",
+  "appName": "Quizzers",
+  "webDir": "www",
+  "android": { "allowMixedContent": false },
+  "backgroundColor": "#e8452f"
+}

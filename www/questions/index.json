@@ -1,0 +1,17 @@
+{
+ "packs": [
+  "base.json",
+  "p01-SCIENZA.json",
+  "p01-LOGICA.json",
+  "p01-INTRATTENIMENTO.json",
+  "p01-ARTE.json",
+  "p01-MONDO.json",
+  "p01-SPORT.json",
+  "p02-b1-log.json",
+  "p02-b1-sci.json",
+  "p02-b1-int.json",
+  "p02-b1-spo.json",
+  "p02-b1-mon.json",
+  "p02-b1-art.json"
+ ]
+}

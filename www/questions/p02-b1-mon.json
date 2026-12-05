@@ -1,0 +1,306 @@
+{
+ "pack": "p02-b1-mon",
+ "version": 1,
+ "questions": [
+  {
+   "id": "p02-mon-1-001",
+   "c": "mondo",
+   "b": 1,
+   "q": "Qual è il fiume più lungo d'Italia?",
+   "a": [
+    "Tevere",
+    "Adige",
+    "Po"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-mon-1-002",
+   "c": "mondo",
+   "b": 1,
+   "q": "Qual è la capitale del Belgio?",
+   "a": [
+    "Anversa",
+    "Lussemburgo",
+    "Bruxelles"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-mon-1-003",
+   "c": "mondo",
+   "b": 1,
+   "q": "Qual è la capitale dei Paesi Bassi (Olanda)?",
+   "a": [
+    "L'Aia",
+    "Amsterdam",
+    "Rotterdam"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-mon-1-004",
+   "c": "mondo",
+   "b": 1,
+   "q": "Qual è la regione italiana con la superficie più grande?",
+   "a": [
+    "Sicilia",
+    "Piemonte",
+    "Lombardia"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-mon-1-005",
+   "c": "mondo",
+   "b": 1,
+   "q": "Qual è la montagna più alta delle Alpi?",
+   "a": [
+    "Monte Bianco",
+    "Monte Rosa",
+    "Cervino"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-mon-1-006",
+   "c": "mondo",
+   "b": 1,
+   "q": "Su quale fiume nacque la civiltà dell'antico Egitto?",
+   "a": [
+    "Tigri",
+    "Eufrate",
+    "Nilo"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-mon-1-007",
+   "c": "mondo",
+   "b": 1,
+   "q": "Chi riuscì a decifrare i geroglifici egizi grazie alla stele di Rosetta?",
+   "a": [
+    "Schliemann",
+    "Champollion",
+    "Carter"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-mon-1-008",
+   "c": "mondo",
+   "b": 1,
+   "q": "Di quale faraone fu trovata nel 1922 la tomba quasi intatta nella Valle dei Re?",
+   "a": [
+    "Tutankhamon",
+    "Ramses II",
+    "Cheope"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-mon-1-009",
+   "c": "mondo",
+   "b": 1,
+   "q": "Quale faraone fece costruire la Grande Piramide di Giza?",
+   "a": [
+    "Tutankhamon",
+    "Ramses II",
+    "Cheope"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-mon-1-010",
+   "c": "mondo",
+   "b": 1,
+   "q": "Chi fu il primo imperatore di Roma?",
+   "a": [
+    "Giulio Cesare",
+    "Augusto",
+    "Nerone"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-mon-1-011",
+   "c": "mondo",
+   "b": 1,
+   "q": "Quale città romana fu sepolta dall'eruzione del Vesuvio nel 79 d.C.?",
+   "a": [
+    "Ostia",
+    "Paestum",
+    "Pompei"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-mon-1-012",
+   "c": "mondo",
+   "b": 1,
+   "q": "Quale numero indica il numero romano XLVIII?",
+   "a": [
+    "46",
+    "48",
+    "58"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-mon-1-013",
+   "c": "mondo",
+   "b": 1,
+   "q": "Su quanti colli sorse, secondo la tradizione, la città di Roma?",
+   "a": [
+    "7",
+    "5",
+    "9"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-mon-1-014",
+   "c": "mondo",
+   "b": 1,
+   "q": "Quale condottiero romano attraversò il fiume Rubicone nel 49 a.C. con il suo esercito?",
+   "a": [
+    "Annibale",
+    "Giulio Cesare",
+    "Scipione"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-mon-1-015",
+   "c": "mondo",
+   "b": 1,
+   "q": "Quali animali usò Annibale per attraversare le Alpi e attaccare Roma?",
+   "a": [
+    "Cammelli",
+    "Elefanti",
+    "Cavalli"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-mon-1-016",
+   "c": "mondo",
+   "b": 1,
+   "q": "In quale luogo si svolsero le prime Olimpiadi dell'antica Grecia?",
+   "a": [
+    "Olimpia",
+    "Atene",
+    "Sparta"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-mon-1-017",
+   "c": "mondo",
+   "b": 1,
+   "q": "Quale fiume attraversa la città di Londra?",
+   "a": [
+    "Tamigi",
+    "Senna",
+    "Loira"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-mon-1-018",
+   "c": "mondo",
+   "b": 1,
+   "q": "Quale fiume attraversa la città di Verona?",
+   "a": [
+    "Piave",
+    "Mincio",
+    "Adige"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-mon-1-019",
+   "c": "mondo",
+   "b": 1,
+   "q": "Quale fiume attraversa la città di Firenze?",
+   "a": [
+    "Arno",
+    "Tevere",
+    "Po"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-mon-1-020",
+   "c": "mondo",
+   "b": 1,
+   "q": "Qual è la capitale del Portogallo?",
+   "a": [
+    "Porto",
+    "Madrid",
+    "Lisbona"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-mon-1-021",
+   "c": "mondo",
+   "b": 1,
+   "q": "Qual è la capitale della Svezia?",
+   "a": [
+    "Stoccolma",
+    "Oslo",
+    "Copenaghen"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-mon-1-022",
+   "c": "mondo",
+   "b": 1,
+   "q": "In quale regione italiana si trova la città di Matera, famosa per i Sassi?",
+   "a": [
+    "Puglia",
+    "Calabria",
+    "Basilicata"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-mon-1-023",
+   "c": "mondo",
+   "b": 1,
+   "q": "In quale anno Cristoforo Colombo arrivò per la prima volta in America?",
+   "a": [
+    "1492",
+    "1429",
+    "1519"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-mon-1-024",
+   "c": "mondo",
+   "b": 1,
+   "q": "Come si chiama il braccio di mare che separa la Sicilia dalla Calabria?",
+   "a": [
+    "Stretto di Gibilterra",
+    "Stretto di Messina",
+    "Stretto di Bonifacio"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-mon-1-025",
+   "c": "mondo",
+   "b": 1,
+   "q": "Qual è il capoluogo della Sardegna?",
+   "a": [
+    "Sassari",
+    "Cagliari",
+    "Nuoro"
+   ],
+   "k": 1
+  }
+ ]
+}

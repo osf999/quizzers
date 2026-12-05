@@ -1,0 +1,966 @@
+{
+ "pack": "p01-SCIENZA",
+ "version": 1,
+ "questions": [
+  {
+   "id": "p01-sci-2-001",
+   "c": "scienza",
+   "b": 2,
+   "q": "Quale gas presente nell'aria è necessario al nostro corpo per ricavare energia?",
+   "a": [
+    "Elio",
+    "Idrogeno",
+    "Ossigeno"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-2-002",
+   "c": "scienza",
+   "b": 2,
+   "q": "Come si chiama il processo con cui le piante producono zuccheri usando la luce?",
+   "a": [
+    "Fotosintesi",
+    "Digestione",
+    "Evaporazione"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-2-003",
+   "c": "scienza",
+   "b": 2,
+   "q": "Qual è il terzo pianeta in ordine di distanza dal Sole?",
+   "a": [
+    "Marte",
+    "La Terra",
+    "Venere"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-2-004",
+   "c": "scienza",
+   "b": 2,
+   "q": "Quale metallo è liquido a temperatura ambiente?",
+   "a": [
+    "Il ferro",
+    "L'alluminio",
+    "Il mercurio"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-2-005",
+   "c": "scienza",
+   "b": 2,
+   "q": "Come si chiama il passaggio dell'acqua dallo stato liquido a quello di vapore?",
+   "a": [
+    "Evaporazione",
+    "Fusione",
+    "Condensazione"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-2-006",
+   "c": "scienza",
+   "b": 2,
+   "q": "Quali organi filtrano il sangue producendo l'urina?",
+   "a": [
+    "Il fegato",
+    "I reni",
+    "Il pancreas"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-2-007",
+   "c": "scienza",
+   "b": 2,
+   "q": "Quale di questi animali è un anfibio?",
+   "a": [
+    "Il coccodrillo",
+    "La tartaruga",
+    "La salamandra"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-2-008",
+   "c": "scienza",
+   "b": 2,
+   "q": "Quale grandezza misura un termometro?",
+   "a": [
+    "La temperatura",
+    "Il peso",
+    "La pressione"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-2-009",
+   "c": "scienza",
+   "b": 2,
+   "q": "Come si chiama la forza che ci tiene attaccati al suolo?",
+   "a": [
+    "Magnetismo",
+    "Gravità",
+    "Attrito"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-2-010",
+   "c": "scienza",
+   "b": 2,
+   "q": "Quale di questi materiali conduce bene l'elettricità?",
+   "a": [
+    "La gomma",
+    "Il vetro",
+    "Il rame"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-2-011",
+   "c": "scienza",
+   "b": 2,
+   "q": "Come si chiama la galassia in cui si trova il Sistema Solare?",
+   "a": [
+    "Via Lattea",
+    "Andromeda",
+    "Orione"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-2-012",
+   "c": "scienza",
+   "b": 2,
+   "q": "Quale vitamina è particolarmente abbondante negli agrumi?",
+   "a": [
+    "Vitamina D",
+    "Vitamina C",
+    "Vitamina A"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-2-013",
+   "c": "scienza",
+   "b": 2,
+   "q": "Quale di questi oggetti viene attirato da una calamita?",
+   "a": [
+    "Un pezzo di legno",
+    "Un bicchiere di vetro",
+    "Una graffetta d'acciaio"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-2-014",
+   "c": "scienza",
+   "b": 2,
+   "q": "In quali nuvole si formano di solito i temporali?",
+   "a": [
+    "Cumulonembi",
+    "Cirri",
+    "Nebbia bassa"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-2-015",
+   "c": "scienza",
+   "b": 2,
+   "q": "Quale di questi animali è un marsupiale?",
+   "a": [
+    "Il lemure",
+    "Il canguro",
+    "Il tasso"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-2-016",
+   "c": "scienza",
+   "b": 2,
+   "q": "Quale sostanza contenuta nei globuli rossi trasporta l'ossigeno?",
+   "a": [
+    "Insulina",
+    "Cheratina",
+    "Emoglobina"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-2-017",
+   "c": "scienza",
+   "b": 2,
+   "q": "Quale fenomeno provoca l'alternarsi del giorno e della notte?",
+   "a": [
+    "La rotazione della Terra su se stessa",
+    "Il giro della Terra intorno al Sole",
+    "Il giro della Luna intorno alla Terra"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-2-018",
+   "c": "scienza",
+   "b": 2,
+   "q": "Come si chiama l'insieme di tutte le ossa del corpo?",
+   "a": [
+    "Muscolatura",
+    "Scheletro",
+    "Sistema nervoso"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-2-019",
+   "c": "scienza",
+   "b": 2,
+   "q": "Qual è il più grande animale vivente sulla Terra?",
+   "a": [
+    "L'elefante africano",
+    "Lo squalo balena",
+    "La balenottera azzurra"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-2-020",
+   "c": "scienza",
+   "b": 2,
+   "q": "Il granito è un tipo di roccia…",
+   "a": [
+    "Magmatica",
+    "Sedimentaria",
+    "Organica"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-3-001",
+   "c": "scienza",
+   "b": 3,
+   "q": "Quale organello della cellula vegetale contiene la clorofilla?",
+   "a": [
+    "Cloroplasto",
+    "Mitocondrio",
+    "Ribosoma"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-3-002",
+   "c": "scienza",
+   "b": 3,
+   "q": "Quale organello produce gran parte dell'energia della cellula?",
+   "a": [
+    "Nucleo",
+    "Mitocondrio",
+    "Vacuolo"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-3-003",
+   "c": "scienza",
+   "b": 3,
+   "q": "Qual è il pH dell'acqua pura a 25 °C?",
+   "a": [
+    "1",
+    "14",
+    "7"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-3-004",
+   "c": "scienza",
+   "b": 3,
+   "q": "Qual è il gas più abbondante nell'aria che respiriamo?",
+   "a": [
+    "Azoto",
+    "Ossigeno",
+    "Anidride carbonica"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-3-005",
+   "c": "scienza",
+   "b": 3,
+   "q": "Qual è l'unità di misura della forza nel Sistema Internazionale?",
+   "a": [
+    "Joule",
+    "Newton",
+    "Watt"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-3-006",
+   "c": "scienza",
+   "b": 3,
+   "q": "Quale scienziato formulò la legge di gravitazione universale?",
+   "a": [
+    "Galileo Galilei",
+    "Charles Darwin",
+    "Isaac Newton"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-3-007",
+   "c": "scienza",
+   "b": 3,
+   "q": "Quale ghiandola produce l'insulina?",
+   "a": [
+    "Il pancreas",
+    "La tiroide",
+    "Il fegato"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-3-008",
+   "c": "scienza",
+   "b": 3,
+   "q": "Come si chiamano le particelle con carica negativa di un atomo?",
+   "a": [
+    "Protoni",
+    "Elettroni",
+    "Neutroni"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-3-009",
+   "c": "scienza",
+   "b": 3,
+   "q": "In quale strato dell'atmosfera si trova lo strato di ozono che ci protegge dai raggi UV?",
+   "a": [
+    "Troposfera",
+    "Esosfera",
+    "Stratosfera"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-3-010",
+   "c": "scienza",
+   "b": 3,
+   "q": "Che cosa provoca l'alternarsi delle stagioni?",
+   "a": [
+    "L'inclinazione dell'asse terrestre",
+    "La variazione della distanza dal Sole",
+    "La rotazione della Luna"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-3-011",
+   "c": "scienza",
+   "b": 3,
+   "q": "Qual è il simbolo chimico del sodio?",
+   "a": [
+    "So",
+    "Na",
+    "Sd"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-3-012",
+   "c": "scienza",
+   "b": 3,
+   "q": "Quali cellule del sangue difendono l'organismo dalle infezioni?",
+   "a": [
+    "Globuli rossi",
+    "Piastrine",
+    "Globuli bianchi"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-3-013",
+   "c": "scienza",
+   "b": 3,
+   "q": "Con quale strumento si misura la pressione atmosferica?",
+   "a": [
+    "Barometro",
+    "Igrometro",
+    "Anemometro"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-3-014",
+   "c": "scienza",
+   "b": 3,
+   "q": "Che forma ha la molecola del DNA?",
+   "a": [
+    "Anello singolo",
+    "Doppia elica",
+    "Triplice spirale"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-3-015",
+   "c": "scienza",
+   "b": 3,
+   "q": "Che cosa studia la sismologia?",
+   "a": [
+    "I vulcani",
+    "Le nuvole",
+    "I terremoti"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-3-016",
+   "c": "scienza",
+   "b": 3,
+   "q": "La carenza di quale vitamina causa lo scorbuto?",
+   "a": [
+    "Vitamina C",
+    "Vitamina D",
+    "Vitamina K"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-3-017",
+   "c": "scienza",
+   "b": 3,
+   "q": "Quale elemento chimico ha numero atomico 1?",
+   "a": [
+    "Elio",
+    "Idrogeno",
+    "Litio"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-3-018",
+   "c": "scienza",
+   "b": 3,
+   "q": "Quale di questi organismi ha cellule senza nucleo definito?",
+   "a": [
+    "Un fungo",
+    "Una pianta",
+    "Un batterio"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-3-019",
+   "c": "scienza",
+   "b": 3,
+   "q": "Come si chiama l'energia posseduta da un corpo in movimento?",
+   "a": [
+    "Energia cinetica",
+    "Energia potenziale",
+    "Energia nucleare"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-3-020",
+   "c": "scienza",
+   "b": 3,
+   "q": "Che cosa sono le stalattiti?",
+   "a": [
+    "Formazioni calcaree che salgono dal pavimento delle grotte",
+    "Formazioni calcaree che pendono dal soffitto delle grotte",
+    "Rocce vulcaniche espulse dai crateri"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-4-001",
+   "c": "scienza",
+   "b": 4,
+   "q": "Qual è il valore approssimativo dell'accelerazione di gravità sulla superficie terrestre?",
+   "a": [
+    "1,6 m/s²",
+    "9,8 m/s²",
+    "98 m/s²"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-4-002",
+   "c": "scienza",
+   "b": 4,
+   "q": "Come si chiama il processo in cui l'RNA messaggero viene usato per costruire una proteina?",
+   "a": [
+    "Replicazione",
+    "Fotosintesi",
+    "Traduzione"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-4-003",
+   "c": "scienza",
+   "b": 4,
+   "q": "Quale legge collega tensione, resistenza e intensità di corrente (V = R · I)?",
+   "a": [
+    "Legge di Ohm",
+    "Legge di Coulomb",
+    "Legge di Faraday"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-4-004",
+   "c": "scienza",
+   "b": 4,
+   "q": "Quale particella dell'atomo determina il numero atomico di un elemento?",
+   "a": [
+    "Il neutrone",
+    "Il protone",
+    "L'elettrone"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-4-005",
+   "c": "scienza",
+   "b": 4,
+   "q": "Come si chiama il legame chimico che si forma condividendo coppie di elettroni?",
+   "a": [
+    "Ionico",
+    "Metallico",
+    "Covalente"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-4-006",
+   "c": "scienza",
+   "b": 4,
+   "q": "Qual è la formula chimica del sale da cucina?",
+   "a": [
+    "NaCl",
+    "KCl",
+    "CaCO3"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-4-007",
+   "c": "scienza",
+   "b": 4,
+   "q": "Quale ormone abbassa la concentrazione di glucosio nel sangue?",
+   "a": [
+    "Adrenalina",
+    "Insulina",
+    "Tiroxina"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-4-008",
+   "c": "scienza",
+   "b": 4,
+   "q": "Quale valore di pH ha una soluzione acida?",
+   "a": [
+    "Uguale a 7",
+    "Superiore a 7",
+    "Inferiore a 7"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-4-009",
+   "c": "scienza",
+   "b": 4,
+   "q": "Chi pubblicò nel 1869 una tavola periodica degli elementi ordinati per peso atomico?",
+   "a": [
+    "Dmitrij Mendeleev",
+    "Antoine Lavoisier",
+    "Niels Bohr"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-4-010",
+   "c": "scienza",
+   "b": 4,
+   "q": "Quale processo cellulare produce quattro cellule con metà dei cromosomi?",
+   "a": [
+    "Mitosi",
+    "Meiosi",
+    "Fagocitosi"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-4-011",
+   "c": "scienza",
+   "b": 4,
+   "q": "Quale grandezza fisica si misura in watt?",
+   "a": [
+    "L'energia",
+    "La tensione",
+    "La potenza"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-4-012",
+   "c": "scienza",
+   "b": 4,
+   "q": "Quale di questi è un gas nobile?",
+   "a": [
+    "Argon",
+    "Azoto",
+    "Cloro"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-4-013",
+   "c": "scienza",
+   "b": 4,
+   "q": "Quale scienziato studiò l'ereditarietà dei caratteri con esperimenti sui piselli?",
+   "a": [
+    "Charles Darwin",
+    "Gregor Mendel",
+    "Louis Pasteur"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-4-014",
+   "c": "scienza",
+   "b": 4,
+   "q": "Quale fenomeno fa sembrare spezzato un bastone immerso in parte nell'acqua?",
+   "a": [
+    "Riflessione",
+    "Diffrazione",
+    "Rifrazione"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-4-015",
+   "c": "scienza",
+   "b": 4,
+   "q": "Qual è, circa, la velocità del suono nell'aria a 20 °C?",
+   "a": [
+    "340 m/s",
+    "34 m/s",
+    "3.400 m/s"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-4-016",
+   "c": "scienza",
+   "b": 4,
+   "q": "Le proteine sono formate da catene di…",
+   "a": [
+    "Nucleotidi",
+    "Amminoacidi",
+    "Acidi grassi"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-4-017",
+   "c": "scienza",
+   "b": 4,
+   "q": "Di che natura sono le onde luminose?",
+   "a": [
+    "Sonora",
+    "Meccanica",
+    "Elettromagnetica"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-4-018",
+   "c": "scienza",
+   "b": 4,
+   "q": "Quale organo produce la bile?",
+   "a": [
+    "Il fegato",
+    "La milza",
+    "Lo stomaco"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-4-019",
+   "c": "scienza",
+   "b": 4,
+   "q": "Che cosa afferma il principio d'inerzia?",
+   "a": [
+    "La forza è uguale a massa per accelerazione",
+    "Un corpo su cui non agiscono forze mantiene il proprio stato di moto",
+    "A ogni azione corrisponde una reazione uguale e contraria"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-4-020",
+   "c": "scienza",
+   "b": 4,
+   "q": "Come si chiama lo strato della Terra compreso tra la crosta e il nucleo?",
+   "a": [
+    "Esosfera",
+    "Ionosfera",
+    "Mantello"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-5-001",
+   "c": "scienza",
+   "b": 5,
+   "q": "Chi scoprì la penicillina nel 1928?",
+   "a": [
+    "Louis Pasteur",
+    "Robert Koch",
+    "Alexander Fleming"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-5-002",
+   "c": "scienza",
+   "b": 5,
+   "q": "Quale fisico formulò il principio di indeterminazione?",
+   "a": [
+    "Werner Heisenberg",
+    "Niels Bohr",
+    "Max Planck"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-5-003",
+   "c": "scienza",
+   "b": 5,
+   "q": "Qual è l'unità di misura della quantità di sostanza nel Sistema Internazionale?",
+   "a": [
+    "Candela",
+    "Mole",
+    "Kelvin"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-5-004",
+   "c": "scienza",
+   "b": 5,
+   "q": "Quale organo produce la maggior parte dell'eritropoietina, l'ormone che stimola la produzione di globuli rossi?",
+   "a": [
+    "La milza",
+    "Il pancreas",
+    "Il rene"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-5-005",
+   "c": "scienza",
+   "b": 5,
+   "q": "Quale legge afferma che, a temperatura costante, il volume di un gas è inversamente proporzionale alla sua pressione?",
+   "a": [
+    "Legge di Boyle-Mariotte",
+    "Legge di Charles",
+    "Legge di Avogadro"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-5-006",
+   "c": "scienza",
+   "b": 5,
+   "q": "Su quale pianeta un giorno dura più di un anno?",
+   "a": [
+    "Marte",
+    "Venere",
+    "Giove"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-5-007",
+   "c": "scienza",
+   "b": 5,
+   "q": "In quale fase della mitosi i cromosomi si allineano sul piano equatoriale della cellula?",
+   "a": [
+    "Profase",
+    "Telofase",
+    "Metafase"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-5-008",
+   "c": "scienza",
+   "b": 5,
+   "q": "Quale elemento chimico ha come simbolo W?",
+   "a": [
+    "Tungsteno",
+    "Zolfo",
+    "Zirconio"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-5-009",
+   "c": "scienza",
+   "b": 5,
+   "q": "Chi scoprì i raggi X nel 1895?",
+   "a": [
+    "Henri Becquerel",
+    "Wilhelm Röntgen",
+    "Pierre Curie"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-5-010",
+   "c": "scienza",
+   "b": 5,
+   "q": "Quale particella media l'interazione elettromagnetica?",
+   "a": [
+    "Il gluone",
+    "Il bosone W",
+    "Il fotone"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-5-011",
+   "c": "scienza",
+   "b": 5,
+   "q": "Quale organello cellulare è la sede della sintesi proteica?",
+   "a": [
+    "Il ribosoma",
+    "Il lisosoma",
+    "L'apparato di Golgi"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-5-012",
+   "c": "scienza",
+   "b": 5,
+   "q": "Quale naturalista elaborò, indipendentemente da Darwin, una teoria dell'evoluzione per selezione naturale?",
+   "a": [
+    "Jean-Baptiste Lamarck",
+    "Alfred Russel Wallace",
+    "Thomas Huxley"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-5-013",
+   "c": "scienza",
+   "b": 5,
+   "q": "Quanto è lungo, circa, un anno luce?",
+   "a": [
+    "950 miliardi di km",
+    "95.000 miliardi di km",
+    "9.500 miliardi di km"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-5-014",
+   "c": "scienza",
+   "b": 5,
+   "q": "Quale ghiandola secerne la melatonina?",
+   "a": [
+    "L'epifisi",
+    "L'ipofisi",
+    "Il surrene"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-5-015",
+   "c": "scienza",
+   "b": 5,
+   "q": "Qual è l'ordine di grandezza del numero di Avogadro?",
+   "a": [
+    "10⁸",
+    "10²³",
+    "10⁻¹⁹"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-5-016",
+   "c": "scienza",
+   "b": 5,
+   "q": "Come si chiamano le piccole aperture sulle foglie che regolano gli scambi gassosi?",
+   "a": [
+    "Cuticole",
+    "Vasi xilematici",
+    "Stomi"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-5-017",
+   "c": "scienza",
+   "b": 5,
+   "q": "Quale di queste radiazioni ha la lunghezza d'onda più corta?",
+   "a": [
+    "Raggi gamma",
+    "Microonde",
+    "Infrarossi"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-sci-5-018",
+   "c": "scienza",
+   "b": 5,
+   "q": "Quale astronomo formulò le leggi sul moto dei pianeti con orbite ellittiche?",
+   "a": [
+    "Niccolò Copernico",
+    "Giovanni Keplero",
+    "Tycho Brahe"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-sci-5-019",
+   "c": "scienza",
+   "b": 5,
+   "q": "Quale malattia dei bambini è causata dalla carenza di vitamina D?",
+   "a": [
+    "Scorbuto",
+    "Beri-beri",
+    "Rachitismo"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-sci-5-020",
+   "c": "scienza",
+   "b": 5,
+   "q": "Per quale fenomeno Einstein ricevette il Nobel per la fisica?",
+   "a": [
+    "Effetto fotoelettrico",
+    "Effetto Doppler",
+    "Effetto Compton"
+   ],
+   "k": 0
+  }
+ ]
+}

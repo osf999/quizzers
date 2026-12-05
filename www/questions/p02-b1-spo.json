@@ -1,0 +1,306 @@
+{
+ "pack": "p02-b1-spo",
+ "version": 1,
+ "questions": [
+  {
+   "id": "p02-spo-1-001",
+   "c": "sport",
+   "b": 1,
+   "q": "Quanti giocatori di una squadra stanno in campo contemporaneamente a pallavolo?",
+   "a": [
+    "5",
+    "7",
+    "6"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-spo-1-002",
+   "c": "sport",
+   "b": 1,
+   "q": "Quante volte al massimo una squadra di pallavolo può toccare la palla prima di rimandarla di là dalla rete?",
+   "a": [
+    "3",
+    "2",
+    "4"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-spo-1-003",
+   "c": "sport",
+   "b": 1,
+   "q": "A quanti punti si vince un set normale di pallavolo (non il set decisivo)?",
+   "a": [
+    "25",
+    "21",
+    "15"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-spo-1-004",
+   "c": "sport",
+   "b": 1,
+   "q": "Quanto è lunga una maratona?",
+   "a": [
+    "40 km e 195 metri",
+    "42 km e 195 metri",
+    "41 km e 295 metri"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-spo-1-005",
+   "c": "sport",
+   "b": 1,
+   "q": "In una piscina olimpica, quante vasche (lunghezze) si nuotano per fare 200 metri?",
+   "a": [
+    "2",
+    "4",
+    "8"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-spo-1-006",
+   "c": "sport",
+   "b": 1,
+   "q": "Da quanti cerchi intrecciati è formato il simbolo delle Olimpiadi?",
+   "a": [
+    "4",
+    "6",
+    "5"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-spo-1-007",
+   "c": "sport",
+   "b": 1,
+   "q": "In quale città italiana si svolsero le Olimpiadi estive del 1960?",
+   "a": [
+    "Roma",
+    "Torino",
+    "Milano"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-spo-1-008",
+   "c": "sport",
+   "b": 1,
+   "q": "Di che colore è la maglia del leader del Tour de France?",
+   "a": [
+    "Gialla",
+    "Rosa",
+    "Verde"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-spo-1-009",
+   "c": "sport",
+   "b": 1,
+   "q": "Nel tennis, dopo il punteggio di 30 il punto successivo vale:",
+   "a": [
+    "45",
+    "35",
+    "40"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-spo-1-010",
+   "c": "sport",
+   "b": 1,
+   "q": "Nel rugby a 15, quanti giocatori per squadra stanno in campo?",
+   "a": [
+    "13",
+    "15",
+    "11"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-spo-1-011",
+   "c": "sport",
+   "b": 1,
+   "q": "A quale distanza dalla porta si trova il dischetto del calcio di rigore?",
+   "a": [
+    "11 metri",
+    "9 metri",
+    "13 metri"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-spo-1-012",
+   "c": "sport",
+   "b": 1,
+   "q": "Quale stile del nuoto è chiamato anche \"crawl\"?",
+   "a": [
+    "Rana",
+    "Dorso",
+    "Stile libero"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-spo-1-013",
+   "c": "sport",
+   "b": 1,
+   "q": "Quanti ostacoli ci sono nella gara dei 110 metri ostacoli?",
+   "a": [
+    "10",
+    "8",
+    "12"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-spo-1-014",
+   "c": "sport",
+   "b": 1,
+   "q": "Quanti birilli ci sono da abbattere nel bowling?",
+   "a": [
+    "9",
+    "10",
+    "12"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-spo-1-015",
+   "c": "sport",
+   "b": 1,
+   "q": "In quale città si gioca il torneo di tennis del Roland Garros?",
+   "a": [
+    "Parigi",
+    "Londra",
+    "Melbourne"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-spo-1-016",
+   "c": "sport",
+   "b": 1,
+   "q": "In quale città italiana ha sede la fabbrica della Ferrari?",
+   "a": [
+    "Monza",
+    "Imola",
+    "Maranello"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-spo-1-017",
+   "c": "sport",
+   "b": 1,
+   "q": "Quale famosa corsa di cavalli si svolge a Siena, in Piazza del Campo?",
+   "a": [
+    "Il Palio",
+    "La Quintana",
+    "La Giostra del Saracino"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-spo-1-018",
+   "c": "sport",
+   "b": 1,
+   "q": "Quanti giocatori di una squadra stanno in acqua contemporaneamente nella pallanuoto, portiere compreso?",
+   "a": [
+    "6",
+    "7",
+    "11"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-spo-1-019",
+   "c": "sport",
+   "b": 1,
+   "q": "Quale sport si gioca con una racchetta e un volano?",
+   "a": [
+    "Squash",
+    "Ping pong",
+    "Badminton"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-spo-1-020",
+   "c": "sport",
+   "b": 1,
+   "q": "Nel baseball, quanti strike fanno uscire il battitore?",
+   "a": [
+    "3",
+    "4",
+    "2"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-spo-1-021",
+   "c": "sport",
+   "b": 1,
+   "q": "Nel curling, che cosa si fa scivolare sul ghiaccio verso il bersaglio?",
+   "a": [
+    "Un disco di gomma",
+    "Una pietra di granito",
+    "Una palla di legno"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-spo-1-022",
+   "c": "sport",
+   "b": 1,
+   "q": "In che anno Torino ospitò le Olimpiadi invernali?",
+   "a": [
+    "2002",
+    "2010",
+    "2006"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-spo-1-023",
+   "c": "sport",
+   "b": 1,
+   "q": "Una pista di atletica è lunga 400 metri. Quanti giri servono per correre i 5000 metri?",
+   "a": [
+    "10 giri",
+    "15 giri",
+    "12 giri e mezzo"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-spo-1-024",
+   "c": "sport",
+   "b": 1,
+   "q": "Quale squadra di calcio italiana è soprannominata \"la Vecchia Signora\"?",
+   "a": [
+    "Torino",
+    "Juventus",
+    "Inter"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-spo-1-025",
+   "c": "sport",
+   "b": 1,
+   "q": "In che anno l'Italia vinse i Mondiali di calcio in Spagna?",
+   "a": [
+    "1978",
+    "1982",
+    "1986"
+   ],
+   "k": 1
+  }
+ ]
+}

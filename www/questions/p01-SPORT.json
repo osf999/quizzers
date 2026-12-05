@@ -1,0 +1,966 @@
+{
+ "pack": "p01-SPORT",
+ "version": 1,
+ "questions": [
+  {
+   "id": "p01-spo-2-001",
+   "c": "sport",
+   "b": 2,
+   "q": "In quale sport si fanno scivolare pesanti pietre su una pista di ghiaccio?",
+   "a": [
+    "Bob",
+    "Biathlon",
+    "Curling"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-2-002",
+   "c": "sport",
+   "b": 2,
+   "q": "Quanti giocatori per squadra sono in campo nel rugby a 15?",
+   "a": [
+    "Dodici",
+    "Quindici",
+    "Diciotto"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-2-003",
+   "c": "sport",
+   "b": 2,
+   "q": "Come si chiama la piattaforma quadrata su cui combattono i pugili?",
+   "a": [
+    "Ring",
+    "Tatami",
+    "Pista"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-2-004",
+   "c": "sport",
+   "b": 2,
+   "q": "Di che colore è il cartellino con cui l'arbitro di calcio espelle un giocatore?",
+   "a": [
+    "Verde",
+    "Giallo",
+    "Rosso"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-2-005",
+   "c": "sport",
+   "b": 2,
+   "q": "Come si chiama la gara in cui si supera un'asticella aiutandosi con una lunga asta?",
+   "a": [
+    "Salto con l'asta",
+    "Salto in alto",
+    "Salto triplo"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-2-006",
+   "c": "sport",
+   "b": 2,
+   "q": "Quale stile di nuoto si fa stando sulla schiena?",
+   "a": [
+    "Rana",
+    "Farfalla",
+    "Dorso"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-2-007",
+   "c": "sport",
+   "b": 2,
+   "q": "Quale sport si gioca sui campi di Wimbledon?",
+   "a": [
+    "Calcio",
+    "Tennis",
+    "Golf"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-2-008",
+   "c": "sport",
+   "b": 2,
+   "q": "Quale paese è la patria del judo?",
+   "a": [
+    "Corea del Sud",
+    "Cina",
+    "Giappone"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-2-009",
+   "c": "sport",
+   "b": 2,
+   "q": "Quale paese ospitò i Mondiali di calcio del 1990?",
+   "a": [
+    "Italia",
+    "Spagna",
+    "Argentina"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-2-010",
+   "c": "sport",
+   "b": 2,
+   "q": "Come si chiama la corsa a squadre in cui gli atleti si passano un testimone?",
+   "a": [
+    "Maratona",
+    "Staffetta",
+    "Gara a ostacoli"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-2-011",
+   "c": "sport",
+   "b": 2,
+   "q": "Quanti punti vale un tiro libero nel basket?",
+   "a": [
+    "Uno",
+    "Due",
+    "Tre"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-2-012",
+   "c": "sport",
+   "b": 2,
+   "q": "In quale sport è diventato famoso Valentino Rossi?",
+   "a": [
+    "Ciclismo",
+    "Automobilismo",
+    "Motociclismo"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-2-013",
+   "c": "sport",
+   "b": 2,
+   "q": "Quale animale è disegnato sullo scudetto giallo della Ferrari?",
+   "a": [
+    "Un cavallo",
+    "Un toro",
+    "Un leone"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-2-014",
+   "c": "sport",
+   "b": 2,
+   "q": "Quale sport unisce nuoto, ciclismo e corsa?",
+   "a": [
+    "Biathlon",
+    "Decathlon",
+    "Triathlon"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-2-015",
+   "c": "sport",
+   "b": 2,
+   "q": "In quale città lombarda si trova un famoso autodromo di Formula 1?",
+   "a": [
+    "Monza",
+    "Bergamo",
+    "Brescia"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-2-016",
+   "c": "sport",
+   "b": 2,
+   "q": "Come si chiama la gara in cui si fa ruotare e lanciare una palla di metallo legata a un cavo?",
+   "a": [
+    "Lancio del disco",
+    "Lancio del martello",
+    "Lancio del peso"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-2-017",
+   "c": "sport",
+   "b": 2,
+   "q": "Quanti giocatori per squadra sono in campo nella pallamano, portiere compreso?",
+   "a": [
+    "Cinque",
+    "Sette",
+    "Nove"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-2-018",
+   "c": "sport",
+   "b": 2,
+   "q": "Quale sport olimpico si pratica con barche a remi?",
+   "a": [
+    "Tuffi",
+    "Sci nautico",
+    "Canottaggio"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-2-019",
+   "c": "sport",
+   "b": 2,
+   "q": "Quanti minuti dura ciascun tempo di una partita di calcio (senza recupero)?",
+   "a": [
+    "Trenta",
+    "Quarantacinque",
+    "Sessanta"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-2-020",
+   "c": "sport",
+   "b": 2,
+   "q": "In quale sport si segna un 'touchdown'?",
+   "a": [
+    "Baseball",
+    "Football americano",
+    "Basket"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-3-001",
+   "c": "sport",
+   "b": 3,
+   "q": "Quanti giocatori ha in campo una squadra di baseball quando difende?",
+   "a": [
+    "Sette",
+    "Nove",
+    "Undici"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-3-002",
+   "c": "sport",
+   "b": 3,
+   "q": "Quale di questi tornei di tennis si gioca sulla terra rossa?",
+   "a": [
+    "US Open",
+    "Wimbledon",
+    "Roland Garros"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-3-003",
+   "c": "sport",
+   "b": 3,
+   "q": "Quale velocista giamaicano vinse 100 e 200 metri alle Olimpiadi del 2008, 2012 e 2016?",
+   "a": [
+    "Usain Bolt",
+    "Jesse Owens",
+    "Carl Lewis"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-3-004",
+   "c": "sport",
+   "b": 3,
+   "q": "In quale città si sono svolte le Olimpiadi estive del 2000?",
+   "a": [
+    "Sydney",
+    "Atlanta",
+    "Atene"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-3-005",
+   "c": "sport",
+   "b": 3,
+   "q": "Quale corsa ciclistica a tappe si svolge ogni anno soprattutto in Francia?",
+   "a": [
+    "Vuelta a España",
+    "Giro d'Italia",
+    "Tour de France"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-3-006",
+   "c": "sport",
+   "b": 3,
+   "q": "Di che colore è la maglia del leader del Giro d'Italia?",
+   "a": [
+    "Gialla",
+    "Verde",
+    "Rosa"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-3-007",
+   "c": "sport",
+   "b": 3,
+   "q": "Quanti punti vale una meta nel rugby a 15?",
+   "a": [
+    "Tre",
+    "Cinque",
+    "Sette"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-3-008",
+   "c": "sport",
+   "b": 3,
+   "q": "In quale sport si disputa lo slalom gigante?",
+   "a": [
+    "Sci alpino",
+    "Bob",
+    "Pattinaggio di figura"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-3-009",
+   "c": "sport",
+   "b": 3,
+   "q": "Come si chiama il piccolo oggetto che si colpisce nel badminton?",
+   "a": [
+    "Pallina",
+    "Volano",
+    "Disco"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-3-010",
+   "c": "sport",
+   "b": 3,
+   "q": "Con quale squadra NBA Michael Jordan vinse sei titoli?",
+   "a": [
+    "Los Angeles Lakers",
+    "Boston Celtics",
+    "Chicago Bulls"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-3-011",
+   "c": "sport",
+   "b": 3,
+   "q": "Quale squadra italiana di calcio è soprannominata 'la Vecchia Signora'?",
+   "a": [
+    "Juventus",
+    "Inter",
+    "Milan"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-3-012",
+   "c": "sport",
+   "b": 3,
+   "q": "Quale squadra condivide con la Lazio lo Stadio Olimpico di Roma?",
+   "a": [
+    "Roma",
+    "Fiorentina",
+    "Napoli"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-3-013",
+   "c": "sport",
+   "b": 3,
+   "q": "Quale pilota tedesco vinse sette titoli mondiali di Formula 1 con Benetton e Ferrari?",
+   "a": [
+    "Sebastian Vettel",
+    "Nico Rosberg",
+    "Michael Schumacher"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-3-014",
+   "c": "sport",
+   "b": 3,
+   "q": "In quale paese fu codificato il calcio moderno, nell'Ottocento?",
+   "a": [
+    "Francia",
+    "Inghilterra",
+    "Italia"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-3-015",
+   "c": "sport",
+   "b": 3,
+   "q": "Come si chiama la gara di atletica composta da dieci prove?",
+   "a": [
+    "Triathlon",
+    "Decathlon",
+    "Pentathlon"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-3-016",
+   "c": "sport",
+   "b": 3,
+   "q": "Quale di queste è una delle tre armi della scherma?",
+   "a": [
+    "Scimitarra",
+    "Mazza",
+    "Sciabola"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-3-017",
+   "c": "sport",
+   "b": 3,
+   "q": "Quanto è lungo un giro di una pista di atletica standard?",
+   "a": [
+    "200 metri",
+    "400 metri",
+    "800 metri"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-3-018",
+   "c": "sport",
+   "b": 3,
+   "q": "In quale sport si compete per la Coppa America?",
+   "a": [
+    "Vela",
+    "Tennis",
+    "Golf"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-3-019",
+   "c": "sport",
+   "b": 3,
+   "q": "Quale calciatore argentino vinse il Mondiale del 1986?",
+   "a": [
+    "Diego Maradona",
+    "Mario Kempes",
+    "Gabriel Batistuta"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-3-020",
+   "c": "sport",
+   "b": 3,
+   "q": "Come si chiama lo sport giapponese in cui due lottatori cercano di spingersi fuori da un cerchio?",
+   "a": [
+    "Judo",
+    "Kendo",
+    "Sumo"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-4-001",
+   "c": "sport",
+   "b": 4,
+   "q": "In che anno si svolsero ad Atene le prime Olimpiadi dell'era moderna?",
+   "a": [
+    "1876",
+    "1896",
+    "1912"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-4-002",
+   "c": "sport",
+   "b": 4,
+   "q": "Quale nazione vinse il primo Mondiale di calcio, nel 1930?",
+   "a": [
+    "Uruguay",
+    "Brasile",
+    "Argentina"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-4-003",
+   "c": "sport",
+   "b": 4,
+   "q": "Quanti tornei del Grande Slam si giocano ogni anno nel tennis?",
+   "a": [
+    "Tre",
+    "Quattro",
+    "Sei"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-4-004",
+   "c": "sport",
+   "b": 4,
+   "q": "Quale ciclista spagnolo vinse cinque Tour de France consecutivi dal 1991 al 1995?",
+   "a": [
+    "Alberto Contador",
+    "Federico Bahamontes",
+    "Miguel Indurain"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-4-005",
+   "c": "sport",
+   "b": 4,
+   "q": "Quale squadra italiana vinse la Coppa dei Campioni sia nel 1989 sia nel 1990?",
+   "a": [
+    "Milan",
+    "Inter",
+    "Juventus"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-4-006",
+   "c": "sport",
+   "b": 4,
+   "q": "Quanti secondi ha una squadra di basket per tirare a canestro dall'inizio del possesso?",
+   "a": [
+    "Venti",
+    "Trenta",
+    "Ventiquattro"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-4-007",
+   "c": "sport",
+   "b": 4,
+   "q": "In quale città si svolsero le Olimpiadi estive del 1960?",
+   "a": [
+    "Tokyo",
+    "Melbourne",
+    "Roma"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-4-008",
+   "c": "sport",
+   "b": 4,
+   "q": "Quale nuotatore statunitense vinse otto ori olimpici a Pechino 2008?",
+   "a": [
+    "Michael Phelps",
+    "Ryan Lochte",
+    "Mark Spitz"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-4-009",
+   "c": "sport",
+   "b": 4,
+   "q": "Chi vinse l'oro olimpico dei 100 metri a Los Angeles 1984?",
+   "a": [
+    "Linford Christie",
+    "Ben Johnson",
+    "Carl Lewis"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-4-010",
+   "c": "sport",
+   "b": 4,
+   "q": "Quale squadra nazionale vinse gli Europei di calcio disputati nel 2021, battendo l'Inghilterra ai rigori in finale?",
+   "a": [
+    "Spagna",
+    "Italia",
+    "Francia"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-4-011",
+   "c": "sport",
+   "b": 4,
+   "q": "Quale sciatore italiano era soprannominato 'la Bomba'?",
+   "a": [
+    "Alberto Tomba",
+    "Kristian Ghedina",
+    "Gustav Thöni"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-4-012",
+   "c": "sport",
+   "b": 4,
+   "q": "Quale arte marziale giapponese significa letteralmente 'via della mano vuota'?",
+   "a": [
+    "Aikido",
+    "Judo",
+    "Karate"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-4-013",
+   "c": "sport",
+   "b": 4,
+   "q": "Quale nazione vinse in casa il Mondiale di calcio del 1998?",
+   "a": [
+    "Italia",
+    "Francia",
+    "Brasile"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-4-014",
+   "c": "sport",
+   "b": 4,
+   "q": "In quale città si trova lo stadio Santiago Bernabéu?",
+   "a": [
+    "Madrid",
+    "Barcellona",
+    "Siviglia"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-4-015",
+   "c": "sport",
+   "b": 4,
+   "q": "Quale ginnasta rumena ottenne il primo 10 perfetto alle Olimpiadi, nel 1976?",
+   "a": [
+    "Simone Biles",
+    "Nadia Comăneci",
+    "Olga Korbut"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-4-016",
+   "c": "sport",
+   "b": 4,
+   "q": "In quale sport il vincitore del Masters riceve la 'giacca verde'?",
+   "a": [
+    "Golf",
+    "Tennis",
+    "Hockey su prato"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-4-017",
+   "c": "sport",
+   "b": 4,
+   "q": "Che cosa indica la bandiera a scacchi in Formula 1?",
+   "a": [
+    "La pista scivolosa",
+    "Un pericolo in pista",
+    "La fine della gara"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-4-018",
+   "c": "sport",
+   "b": 4,
+   "q": "Quanti set deve vincere un tennista nei tornei del Grande Slam maschili per aggiudicarsi la partita?",
+   "a": [
+    "Due",
+    "Tre",
+    "Cinque"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-4-019",
+   "c": "sport",
+   "b": 4,
+   "q": "Quale tennista svedese vinse cinque Wimbledon di fila dal 1976 al 1980?",
+   "a": [
+    "Mats Wilander",
+    "Björn Borg",
+    "Stefan Edberg"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-4-020",
+   "c": "sport",
+   "b": 4,
+   "q": "In quale città dei Paesi Bassi ha sede l'Ajax?",
+   "a": [
+    "Rotterdam",
+    "Eindhoven",
+    "Amsterdam"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-5-001",
+   "c": "sport",
+   "b": 5,
+   "q": "Chi vinse la maratona olimpica di Roma 1960 correndo a piedi nudi?",
+   "a": [
+    "Emil Zátopek",
+    "Haile Gebrselassie",
+    "Abebe Bikila"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-5-002",
+   "c": "sport",
+   "b": 5,
+   "q": "Quale nazione vinse il Mondiale di calcio del 1966?",
+   "a": [
+    "Inghilterra",
+    "Germania Ovest",
+    "Brasile"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-5-003",
+   "c": "sport",
+   "b": 5,
+   "q": "Chi segnò il primo gol dell'Italia nella finale mondiale del 1982 contro la Germania Ovest?",
+   "a": [
+    "Marco Tardelli",
+    "Alessandro Altobelli",
+    "Paolo Rossi"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-5-004",
+   "c": "sport",
+   "b": 5,
+   "q": "Quale ciclista belga, detto 'il Cannibale', vinse cinque Tour de France?",
+   "a": [
+    "Eddy Merckx",
+    "Jacques Anquetil",
+    "Rik Van Looy"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-5-005",
+   "c": "sport",
+   "b": 5,
+   "q": "Quale pilota brasiliano vinse i Mondiali di Formula 1 del 1988, 1990 e 1991?",
+   "a": [
+    "Emerson Fittipaldi",
+    "Ayrton Senna",
+    "Nelson Piquet"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-5-006",
+   "c": "sport",
+   "b": 5,
+   "q": "Quale tennista australiano vinse il Grande Slam, cioè i quattro maggiori tornei in un anno solare, nel 1969?",
+   "a": [
+    "Björn Borg",
+    "Ivan Lendl",
+    "Rod Laver"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-5-007",
+   "c": "sport",
+   "b": 5,
+   "q": "Chi vinse l'oro olimpico dei 100 metri ai Giochi di Tokyo disputati nel 2021?",
+   "a": [
+    "Marcell Jacobs",
+    "Filippo Tortu",
+    "Fred Kerley"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-5-008",
+   "c": "sport",
+   "b": 5,
+   "q": "Quale città ospitò le Olimpiadi invernali del 2006?",
+   "a": [
+    "Salt Lake City",
+    "Torino",
+    "Vancouver"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-5-009",
+   "c": "sport",
+   "b": 5,
+   "q": "Chi inventò la pallacanestro nel 1891?",
+   "a": [
+    "William Morgan",
+    "Abner Doubleday",
+    "James Naismith"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-5-010",
+   "c": "sport",
+   "b": 5,
+   "q": "In che anno si svolse il primo Giro d'Italia?",
+   "a": [
+    "1899",
+    "1909",
+    "1919"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-5-011",
+   "c": "sport",
+   "b": 5,
+   "q": "Quale squadra di calcio inglese gioca nello stadio di Anfield?",
+   "a": [
+    "Liverpool",
+    "Manchester United",
+    "Everton"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-5-012",
+   "c": "sport",
+   "b": 5,
+   "q": "Chi fu il primo atleta a correre il miglio in meno di quattro minuti, nel 1954?",
+   "a": [
+    "John Landy",
+    "Roger Bannister",
+    "Sebastian Coe"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-5-013",
+   "c": "sport",
+   "b": 5,
+   "q": "Quale nome assunse il pugile Cassius Clay dopo la sua conversione?",
+   "a": [
+    "Sugar Ray Robinson",
+    "Rocky Marciano",
+    "Muhammad Ali"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-5-014",
+   "c": "sport",
+   "b": 5,
+   "q": "In quale sport si usa il termine 'eagle' per indicare due colpi sotto il par?",
+   "a": [
+    "Golf",
+    "Baseball",
+    "Cricket"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-5-015",
+   "c": "sport",
+   "b": 5,
+   "q": "Quale tennista italiana vinse il Roland Garros nel 2010?",
+   "a": [
+    "Roberta Vinci",
+    "Francesca Schiavone",
+    "Flavia Pennetta"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-5-016",
+   "c": "sport",
+   "b": 5,
+   "q": "Quale città ospitò le Olimpiadi estive del 1936, quelle di Jesse Owens?",
+   "a": [
+    "Berlino",
+    "Monaco di Baviera",
+    "Amburgo"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-spo-5-017",
+   "c": "sport",
+   "b": 5,
+   "q": "Come si chiama in inglese il giocatore che lancia la palla nel baseball?",
+   "a": [
+    "Catcher",
+    "Batter",
+    "Pitcher"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-5-018",
+   "c": "sport",
+   "b": 5,
+   "q": "Quale ciclista francese fu il primo a vincere cinque Tour de France?",
+   "a": [
+    "Bernard Hinault",
+    "Raymond Poulidor",
+    "Jacques Anquetil"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-spo-5-019",
+   "c": "sport",
+   "b": 5,
+   "q": "Quanti giocatori per squadra sono in campo nel cricket?",
+   "a": [
+    "Nove",
+    "Undici",
+    "Tredici"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-spo-5-020",
+   "c": "sport",
+   "b": 5,
+   "q": "Chi vinse l'oro nel salto in alto a Città del Messico 1968 con una tecnica rivoluzionaria?",
+   "a": [
+    "Valerij Brumel",
+    "Dick Fosbury",
+    "Javier Sotomayor"
+   ],
+   "k": 1
+  }
+ ]
+}

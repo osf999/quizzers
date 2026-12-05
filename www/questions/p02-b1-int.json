@@ -1,0 +1,306 @@
+{
+ "pack": "p02-b1-int",
+ "version": 1,
+ "questions": [
+  {
+   "id": "p02-int-1-001",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "Come si chiama la scuola di magia frequentata da Harry Potter?",
+   "a": [
+    "Beauxbatons",
+    "Hogwarts",
+    "Durmstrang"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-int-1-002",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "Ne «Il Signore degli Anelli», chi deve portare l'Anello fino al Monte Fato?",
+   "a": [
+    "Frodo",
+    "Bilbo",
+    "Gandalf"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-int-1-003",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "Chi ha scritto «Pippi Calzelunghe»?",
+   "a": [
+    "Roald Dahl",
+    "Astrid Lindgren",
+    "Gianni Rodari"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-int-1-004",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "Chi ha scritto «Le avventure di Pinocchio»?",
+   "a": [
+    "Carlo Collodi",
+    "Gianni Rodari",
+    "Edmondo De Amicis"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-int-1-005",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "Chi ha scritto «Le avventure di Tom Sawyer»?",
+   "a": [
+    "Charles Dickens",
+    "Jules Verne",
+    "Mark Twain"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-int-1-006",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "Chi ha scritto «Il giro del mondo in 80 giorni»?",
+   "a": [
+    "Jules Verne",
+    "Emilio Salgari",
+    "Robert Louis Stevenson"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-int-1-007",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "Che pesce è Nemo, il protagonista di «Alla ricerca di Nemo»?",
+   "a": [
+    "Un pesce palla",
+    "Un pesce chirurgo",
+    "Un pesce pagliaccio"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-int-1-008",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "Come si chiama la pesciolina blu smemorata amica di Marlin e Nemo?",
+   "a": [
+    "Dory",
+    "Bruce",
+    "Branchia"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-int-1-009",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "In «Shrek», come si chiama l'asino parlante amico dell'orco?",
+   "a": [
+    "Gatto con gli Stivali",
+    "Lord Farquaad",
+    "Ciuchino"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-int-1-010",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "Come si chiama il robot gonfiabile e gentile di «Big Hero 6»?",
+   "a": [
+    "Eve",
+    "Bumblebee",
+    "Baymax"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-int-1-011",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "Che cosa sogna di diventare il topo Remy in «Ratatouille»?",
+   "a": [
+    "Musicista",
+    "Pittore",
+    "Cuoco"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-int-1-012",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "Come si chiama il cattivo stregone che vuole catturare i Puffi?",
+   "a": [
+    "Crudelia",
+    "Jafar",
+    "Gargamella"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-int-1-013",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "Come si chiama il gatto del malvagio Gargamella?",
+   "a": [
+    "Felix",
+    "Silvestro",
+    "Birba"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-int-1-014",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "Come si chiama l'orso amico di Mowgli nel «Libro della giungla»?",
+   "a": [
+    "Bagheera",
+    "Kaa",
+    "Baloo"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-int-1-015",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "Chi ha scritto «Alice nel Paese delle Meraviglie»?",
+   "a": [
+    "James Matthew Barrie",
+    "Roald Dahl",
+    "Lewis Carroll"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-int-1-016",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "Chi ha scritto «Matilda» e «La fabbrica di cioccolato»?",
+   "a": [
+    "Gianni Rodari",
+    "Roald Dahl",
+    "J. K. Rowling"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-int-1-017",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "Come si chiama il proprietario della famosa fabbrica di cioccolato nel libro di Roald Dahl?",
+   "a": [
+    "Willy Wonka",
+    "Augustus Gloop",
+    "Charlie Bucket"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-int-1-018",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "In «L'era glaciale», che animale è Sid?",
+   "a": [
+    "Un mammut",
+    "Un bradipo",
+    "Una tigre dai denti a sciabola"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-int-1-019",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "In «Madagascar», che animale è Alex?",
+   "a": [
+    "Un leone",
+    "Una zebra",
+    "Un ippopotamo"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-int-1-020",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "Come si chiama l'auto da corsa rossa protagonista del film «Cars»?",
+   "a": [
+    "Saetta McQueen",
+    "Cricchetto",
+    "Doc Hudson"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-int-1-021",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "Come si chiama l'astronauta giocattolo di «Toy Story»?",
+   "a": [
+    "Rex",
+    "Buzz Lightyear",
+    "Mister Potato"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-int-1-022",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "Come si chiama il drago nero amico di Hiccup in «Dragon Trainer»?",
+   "a": [
+    "Drogon",
+    "Sdentato",
+    "Smaug"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-int-1-023",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "Qual è il cibo preferito dell'orso Paddington?",
+   "a": [
+    "Marmellata d'arance",
+    "Miele",
+    "Torta di mele"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-int-1-024",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "Come si chiama l'uccellino giallo amico di Snoopy?",
+   "a": [
+    "Titti",
+    "Woodstock",
+    "Pulcino Pio"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-int-1-025",
+   "c": "intrattenimento",
+   "b": 1,
+   "q": "Come si chiama il pulcino nero che si lamenta «È un'ingiustizia!»?",
+   "a": [
+    "Titti",
+    "Calimero",
+    "Paperotto"
+   ],
+   "k": 1
+  }
+ ]
+}

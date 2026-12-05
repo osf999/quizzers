@@ -1,0 +1,966 @@
+{
+ "pack": "p01-MONDO",
+ "version": 1,
+ "questions": [
+  {
+   "id": "p01-mon-2-001",
+   "c": "mondo",
+   "b": 2,
+   "q": "Qual è la capitale della Germania?",
+   "a": [
+    "Monaco di Baviera",
+    "Amburgo",
+    "Berlino"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-mon-2-002",
+   "c": "mondo",
+   "b": 2,
+   "q": "Qual è la capitale del Brasile?",
+   "a": [
+    "Rio de Janeiro",
+    "Brasilia",
+    "San Paolo"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-2-003",
+   "c": "mondo",
+   "b": 2,
+   "q": "In quale città italiana si trova il Duomo con la grande cupola del Brunelleschi?",
+   "a": [
+    "Siena",
+    "Firenze",
+    "Pisa"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-2-004",
+   "c": "mondo",
+   "b": 2,
+   "q": "Qual è il più grande continente per estensione?",
+   "a": [
+    "L'Asia",
+    "L'Africa",
+    "L'Europa"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-2-005",
+   "c": "mondo",
+   "b": 2,
+   "q": "Quale grande fiume attraversa l'Egitto e sfocia nel Mediterraneo?",
+   "a": [
+    "Il Congo",
+    "Il Niger",
+    "Il Nilo"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-mon-2-006",
+   "c": "mondo",
+   "b": 2,
+   "q": "Come si chiama lo stretto di mare che separa la Sicilia dalla Calabria?",
+   "a": [
+    "Stretto di Messina",
+    "Stretto di Gibilterra",
+    "Stretto di Bonifacio"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-2-007",
+   "c": "mondo",
+   "b": 2,
+   "q": "Quale mare separa l'Italia dalla Croazia?",
+   "a": [
+    "Mar Ionio",
+    "Mar Tirreno",
+    "Mar Adriatico"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-mon-2-008",
+   "c": "mondo",
+   "b": 2,
+   "q": "In quale città si trova la basilica della Sagrada Família?",
+   "a": [
+    "Barcellona",
+    "Madrid",
+    "Valencia"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-2-009",
+   "c": "mondo",
+   "b": 2,
+   "q": "Come si chiama la catena montuosa che comprende le cime più alte del mondo?",
+   "a": [
+    "Le Ande",
+    "L'Himalaya",
+    "Le Alpi"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-2-010",
+   "c": "mondo",
+   "b": 2,
+   "q": "Qual è la capitale della Grecia?",
+   "a": [
+    "Atene",
+    "Salonicco",
+    "Sparta"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-2-011",
+   "c": "mondo",
+   "b": 2,
+   "q": "Chi fu il primo uomo a camminare sulla Luna?",
+   "a": [
+    "Yuri Gagarin",
+    "John Glenn",
+    "Neil Armstrong"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-mon-2-012",
+   "c": "mondo",
+   "b": 2,
+   "q": "Quale antico popolo costruì le grandi piramidi lungo il Nilo?",
+   "a": [
+    "I Romani",
+    "Gli Egizi",
+    "I Greci"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-2-013",
+   "c": "mondo",
+   "b": 2,
+   "q": "Quale città toscana è famosa per il Palio, la corsa di cavalli in Piazza del Campo?",
+   "a": [
+    "Siena",
+    "Arezzo",
+    "Lucca"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-2-014",
+   "c": "mondo",
+   "b": 2,
+   "q": "Qual è la capitale dell'Egitto?",
+   "a": [
+    "Alessandria",
+    "Il Cairo",
+    "Luxor"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-2-015",
+   "c": "mondo",
+   "b": 2,
+   "q": "Quale lingua si parla in Brasile?",
+   "a": [
+    "Lo spagnolo",
+    "L'inglese",
+    "Il portoghese"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-mon-2-016",
+   "c": "mondo",
+   "b": 2,
+   "q": "Quale paese ha una foglia d'acero rossa sulla bandiera?",
+   "a": [
+    "La Svezia",
+    "Il Canada",
+    "L'Irlanda"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-2-017",
+   "c": "mondo",
+   "b": 2,
+   "q": "Qual è il lago più grande d'Italia?",
+   "a": [
+    "Il Lago Maggiore",
+    "Il Lago di Como",
+    "Il Lago di Garda"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-mon-2-018",
+   "c": "mondo",
+   "b": 2,
+   "q": "Quale animale, secondo la leggenda, allattò i gemelli Romolo e Remo?",
+   "a": [
+    "Una lupa",
+    "Un'orsa",
+    "Una capra"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-2-019",
+   "c": "mondo",
+   "b": 2,
+   "q": "In quale paese si trovano le rovine inca di Machu Picchu?",
+   "a": [
+    "In Messico",
+    "In Perù",
+    "In Spagna"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-2-020",
+   "c": "mondo",
+   "b": 2,
+   "q": "Quale città americana è soprannominata 'la Grande Mela'?",
+   "a": [
+    "New York",
+    "Los Angeles",
+    "Chicago"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-3-001",
+   "c": "mondo",
+   "b": 3,
+   "q": "Qual è il fiume più lungo d'Europa?",
+   "a": [
+    "Il Danubio",
+    "Il Reno",
+    "Il Volga"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-mon-3-002",
+   "c": "mondo",
+   "b": 3,
+   "q": "Qual è la capitale del Canada?",
+   "a": [
+    "Toronto",
+    "Ottawa",
+    "Vancouver"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-3-003",
+   "c": "mondo",
+   "b": 3,
+   "q": "A quale dea era dedicato il Partenone di Atene?",
+   "a": [
+    "Afrodite",
+    "Era",
+    "Atena"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-mon-3-004",
+   "c": "mondo",
+   "b": 3,
+   "q": "In quale anno scoppiò la Rivoluzione francese con la presa della Bastiglia?",
+   "a": [
+    "1799",
+    "1789",
+    "1776"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-3-005",
+   "c": "mondo",
+   "b": 3,
+   "q": "Quale stretto separa l'Europa dall'Africa all'ingresso del Mediterraneo?",
+   "a": [
+    "Il Bosforo",
+    "Lo stretto di Gibilterra",
+    "Lo stretto di Magellano"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-3-006",
+   "c": "mondo",
+   "b": 3,
+   "q": "Chi guidò la spedizione dei Mille che sbarcò a Marsala nel 1860?",
+   "a": [
+    "Giuseppe Garibaldi",
+    "Giuseppe Mazzini",
+    "Camillo Benso di Cavour"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-3-007",
+   "c": "mondo",
+   "b": 3,
+   "q": "Qual è il paese più esteso dell'America del Sud?",
+   "a": [
+    "Il Brasile",
+    "L'Argentina",
+    "Il Perù"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-3-008",
+   "c": "mondo",
+   "b": 3,
+   "q": "Qual è la capitale dell'Argentina?",
+   "a": [
+    "Santiago",
+    "Lima",
+    "Buenos Aires"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-mon-3-009",
+   "c": "mondo",
+   "b": 3,
+   "q": "Quale canale artificiale collega il Mar Mediterraneo al Mar Rosso?",
+   "a": [
+    "Il Canale di Panama",
+    "Il Canale di Corinto",
+    "Il Canale di Suez"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-mon-3-010",
+   "c": "mondo",
+   "b": 3,
+   "q": "Chi fu il primo re dell'Italia unita?",
+   "a": [
+    "Umberto I",
+    "Vittorio Emanuele II",
+    "Carlo Alberto"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-3-011",
+   "c": "mondo",
+   "b": 3,
+   "q": "Quale fiume attraversa la città di Parigi?",
+   "a": [
+    "La Loira",
+    "Il Reno",
+    "La Senna"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-mon-3-012",
+   "c": "mondo",
+   "b": 3,
+   "q": "Quale popolo, guidato da Annibale, attraversò le Alpi con gli elefanti per attaccare Roma?",
+   "a": [
+    "I Cartaginesi",
+    "I Galli",
+    "I Persiani"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-3-013",
+   "c": "mondo",
+   "b": 3,
+   "q": "Quale oceano bagna le coste orientali dell'Africa?",
+   "a": [
+    "L'oceano Atlantico",
+    "L'oceano Indiano",
+    "L'oceano Pacifico"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-3-014",
+   "c": "mondo",
+   "b": 3,
+   "q": "Qual è la capitale della Turchia?",
+   "a": [
+    "Ankara",
+    "Istanbul",
+    "Smirne"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-3-015",
+   "c": "mondo",
+   "b": 3,
+   "q": "Quale catena montuosa è considerata il confine tra Europa e Asia in Russia?",
+   "a": [
+    "I Pirenei",
+    "Gli Urali",
+    "I Carpazi"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-3-016",
+   "c": "mondo",
+   "b": 3,
+   "q": "Quale città della Basilicata è famosa per i Sassi, antiche abitazioni scavate nella roccia?",
+   "a": [
+    "Lecce",
+    "Matera",
+    "Bari"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-3-017",
+   "c": "mondo",
+   "b": 3,
+   "q": "Qual è il capoluogo dell'Abruzzo?",
+   "a": [
+    "L'Aquila",
+    "Campobasso",
+    "Perugia"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-3-018",
+   "c": "mondo",
+   "b": 3,
+   "q": "Qual è la capitale della Svizzera?",
+   "a": [
+    "Berna",
+    "Zurigo",
+    "Ginevra"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-3-019",
+   "c": "mondo",
+   "b": 3,
+   "q": "Qual è la capitale degli Stati Uniti d'America?",
+   "a": [
+    "Washington",
+    "New York",
+    "Los Angeles"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-3-020",
+   "c": "mondo",
+   "b": 3,
+   "q": "Quale antico impero sudamericano aveva come capitale la città di Cuzco?",
+   "a": [
+    "L'impero Azteco",
+    "La civiltà Maya",
+    "L'impero Inca"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-mon-4-001",
+   "c": "mondo",
+   "b": 4,
+   "q": "Quale comandante francese fu sconfitto nella battaglia di Waterloo nel 1815?",
+   "a": [
+    "Luigi XVI",
+    "Carlo Magno",
+    "Napoleone Bonaparte"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-mon-4-002",
+   "c": "mondo",
+   "b": 4,
+   "q": "In quale anno iniziò la Prima guerra mondiale?",
+   "a": [
+    "1915",
+    "1917",
+    "1914"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-mon-4-003",
+   "c": "mondo",
+   "b": 4,
+   "q": "Qual è la capitale della Norvegia?",
+   "a": [
+    "Oslo",
+    "Stoccolma",
+    "Copenaghen"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-4-004",
+   "c": "mondo",
+   "b": 4,
+   "q": "Quale accordo del 1648 pose fine alla Guerra dei Trent'anni?",
+   "a": [
+    "La Pace di Vestfalia",
+    "Il Congresso di Vienna",
+    "La Pace di Utrecht"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-4-005",
+   "c": "mondo",
+   "b": 4,
+   "q": "Qual è la montagna più alta del mondo rispetto al livello del mare?",
+   "a": [
+    "Il K2",
+    "L'Everest",
+    "Il Kangchenjunga"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-4-006",
+   "c": "mondo",
+   "b": 4,
+   "q": "Qual è la capitale del Kenya?",
+   "a": [
+    "Nairobi",
+    "Dar es Salaam",
+    "Kampala"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-4-007",
+   "c": "mondo",
+   "b": 4,
+   "q": "Quale città fu capitale d'Italia dal 1865 al 1871, prima di Roma?",
+   "a": [
+    "Torino",
+    "Firenze",
+    "Milano"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-4-008",
+   "c": "mondo",
+   "b": 4,
+   "q": "Chi guidò l'India verso l'indipendenza con la resistenza non violenta?",
+   "a": [
+    "Nelson Mandela",
+    "Mahatma Gandhi",
+    "Martin Luther King"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-4-009",
+   "c": "mondo",
+   "b": 4,
+   "q": "Quale fiume attraversa le città di Vienna, Budapest e Belgrado?",
+   "a": [
+    "Il Reno",
+    "L'Elba",
+    "Il Danubio"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-mon-4-010",
+   "c": "mondo",
+   "b": 4,
+   "q": "In quale anno le colonie americane dichiararono l'indipendenza dalla Gran Bretagna?",
+   "a": [
+    "1776",
+    "1789",
+    "1812"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-4-011",
+   "c": "mondo",
+   "b": 4,
+   "q": "Quale di questi paesi europei non ha sbocco sul mare?",
+   "a": [
+    "Il Portogallo",
+    "Il Belgio",
+    "La Svizzera"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-mon-4-012",
+   "c": "mondo",
+   "b": 4,
+   "q": "Quale stretto separa l'Asia dall'America del Nord?",
+   "a": [
+    "Lo stretto di Magellano",
+    "Lo stretto di Hormuz",
+    "Lo stretto di Bering"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-mon-4-013",
+   "c": "mondo",
+   "b": 4,
+   "q": "Come si chiama la penisola dove si trovano Spagna e Portogallo?",
+   "a": [
+    "Penisola iberica",
+    "Penisola balcanica",
+    "Penisola scandinava"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-4-014",
+   "c": "mondo",
+   "b": 4,
+   "q": "Qual è la capitale dell'Austria?",
+   "a": [
+    "Budapest",
+    "Vienna",
+    "Salisburgo"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-4-015",
+   "c": "mondo",
+   "b": 4,
+   "q": "In quale anno affondò il transatlantico Titanic?",
+   "a": [
+    "1905",
+    "1921",
+    "1912"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-mon-4-016",
+   "c": "mondo",
+   "b": 4,
+   "q": "In quale anno i bolscevichi presero il potere in Russia con la Rivoluzione d'Ottobre?",
+   "a": [
+    "1905",
+    "1917",
+    "1924"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-4-017",
+   "c": "mondo",
+   "b": 4,
+   "q": "In quale paese si trova l'antica città scavata nella roccia di Petra?",
+   "a": [
+    "In Siria",
+    "In Giordania",
+    "In Libano"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-4-018",
+   "c": "mondo",
+   "b": 4,
+   "q": "Quale città dell'antica Grecia era famosa per i suoi guerrieri e rivale di Atene?",
+   "a": [
+    "Corinto",
+    "Sparta",
+    "Tebe"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-4-019",
+   "c": "mondo",
+   "b": 4,
+   "q": "Qual è la capitale della Polonia?",
+   "a": [
+    "Varsavia",
+    "Cracovia",
+    "Danzica"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-4-020",
+   "c": "mondo",
+   "b": 4,
+   "q": "Quale paese è chiamato 'la Terra del Sol Levante'?",
+   "a": [
+    "Il Giappone",
+    "La Corea del Sud",
+    "La Thailandia"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-5-001",
+   "c": "mondo",
+   "b": 5,
+   "q": "In quale anno Costantinopoli fu conquistata dagli Ottomani?",
+   "a": [
+    "1492",
+    "1453",
+    "1204"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-5-002",
+   "c": "mondo",
+   "b": 5,
+   "q": "Quale città ospitò nel 1814-1815 il congresso che ridisegnò l'Europa dopo Napoleone?",
+   "a": [
+    "Parigi",
+    "Vienna",
+    "Berlino"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-5-003",
+   "c": "mondo",
+   "b": 5,
+   "q": "Quale paese è il più esteso dell'Africa per superficie?",
+   "a": [
+    "La Repubblica Democratica del Congo",
+    "La Libia",
+    "L'Algeria"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-mon-5-004",
+   "c": "mondo",
+   "b": 5,
+   "q": "In quale anno re Giovanni d'Inghilterra firmò la Magna Charta?",
+   "a": [
+    "1066",
+    "1348",
+    "1215"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-mon-5-005",
+   "c": "mondo",
+   "b": 5,
+   "q": "Quale battaglia del 1066 aprì la strada alla conquista normanna dell'Inghilterra?",
+   "a": [
+    "La battaglia di Trafalgar",
+    "La battaglia di Waterloo",
+    "La battaglia di Hastings"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-mon-5-006",
+   "c": "mondo",
+   "b": 5,
+   "q": "Quale stretto collega il Mar Nero al Mar di Marmara?",
+   "a": [
+    "Il Bosforo",
+    "I Dardanelli",
+    "Lo stretto di Gibilterra"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-5-007",
+   "c": "mondo",
+   "b": 5,
+   "q": "In quale città fu firmato nel 1992 il trattato che istituì l'Unione Europea?",
+   "a": [
+    "Maastricht",
+    "Nizza",
+    "Schengen"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-5-008",
+   "c": "mondo",
+   "b": 5,
+   "q": "Quale impero fu governato da Solimano il Magnifico?",
+   "a": [
+    "L'impero persiano",
+    "L'impero ottomano",
+    "L'impero mongolo"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-5-009",
+   "c": "mondo",
+   "b": 5,
+   "q": "Quale città italiana è soprannominata 'la Superba'?",
+   "a": [
+    "Napoli",
+    "Palermo",
+    "Genova"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-mon-5-010",
+   "c": "mondo",
+   "b": 5,
+   "q": "Quale sovrano unificò per la prima volta la Cina nel 221 a.C.?",
+   "a": [
+    "Qin Shi Huang",
+    "Kublai Khan",
+    "Gengis Khan"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-5-011",
+   "c": "mondo",
+   "b": 5,
+   "q": "In quale anno fu annunciato l'armistizio di Cassibile tra l'Italia e gli Alleati?",
+   "a": [
+    "1943",
+    "1944",
+    "1945"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-5-012",
+   "c": "mondo",
+   "b": 5,
+   "q": "In quale oceano si trova la Fossa delle Marianne, il punto più profondo conosciuto?",
+   "a": [
+    "Oceano Pacifico",
+    "Oceano Atlantico",
+    "Oceano Indiano"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-5-013",
+   "c": "mondo",
+   "b": 5,
+   "q": "In quale giorno si celebra in Italia la Festa della Liberazione?",
+   "a": [
+    "2 giugno",
+    "4 novembre",
+    "25 aprile"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-mon-5-014",
+   "c": "mondo",
+   "b": 5,
+   "q": "Quale paese asiatico ha come capitale Hanoi?",
+   "a": [
+    "Il Laos",
+    "Il Vietnam",
+    "La Thailandia"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-5-015",
+   "c": "mondo",
+   "b": 5,
+   "q": "Come si chiama l'ondata di rivoluzioni che scosse l'Europa nel 1848?",
+   "a": [
+    "Restaurazione",
+    "Primavera dei popoli",
+    "Rivoluzione industriale"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-5-016",
+   "c": "mondo",
+   "b": 5,
+   "q": "Quale fiume attraversa le città tedesche di Colonia e Düsseldorf?",
+   "a": [
+    "L'Elba",
+    "Il Reno",
+    "Il Danubio"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-5-017",
+   "c": "mondo",
+   "b": 5,
+   "q": "Quale paese africano ha come capitale Addis Abeba?",
+   "a": [
+    "L'Etiopia",
+    "L'Eritrea",
+    "La Somalia"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-5-018",
+   "c": "mondo",
+   "b": 5,
+   "q": "Quale imperatore bizantino fece compilare il Corpus iuris civilis?",
+   "a": [
+    "Giustiniano",
+    "Costantino",
+    "Teodosio"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-mon-5-019",
+   "c": "mondo",
+   "b": 5,
+   "q": "Qual è il fiume più lungo del Sud America?",
+   "a": [
+    "L'Orinoco",
+    "Il Rio delle Amazzoni",
+    "Il Paraná"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-mon-5-020",
+   "c": "mondo",
+   "b": 5,
+   "q": "In quale località della Crimea si incontrarono Roosevelt, Churchill e Stalin nel febbraio 1945?",
+   "a": [
+    "Potsdam",
+    "Teheran",
+    "Jalta"
+   ],
+   "k": 2
+  }
+ ]
+}

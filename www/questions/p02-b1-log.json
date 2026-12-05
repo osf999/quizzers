@@ -1,0 +1,306 @@
+{
+ "pack": "p02-b1-log",
+ "version": 1,
+ "questions": [
+  {
+   "id": "p02-log-1-001",
+   "c": "logica",
+   "b": 1,
+   "q": "Quanto fa 7 × 9?",
+   "a": [
+    "63",
+    "56",
+    "72"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-log-1-002",
+   "c": "logica",
+   "b": 1,
+   "q": "Quanto fa 12 × 6?",
+   "a": [
+    "68",
+    "72",
+    "76"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-log-1-003",
+   "c": "logica",
+   "b": 1,
+   "q": "Un libro costa 8 euro. Quanto spendi per comprarne 7?",
+   "a": [
+    "56 euro",
+    "48 euro",
+    "64 euro"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-log-1-004",
+   "c": "logica",
+   "b": 1,
+   "q": "Quanto fa 144 diviso 12?",
+   "a": [
+    "11",
+    "12",
+    "14"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-log-1-005",
+   "c": "logica",
+   "b": 1,
+   "q": "Un treno parte alle 14:45 e il viaggio dura 1 ora e 30 minuti. A che ora arriva?",
+   "a": [
+    "16:45",
+    "16:15",
+    "15:15"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-log-1-006",
+   "c": "logica",
+   "b": 1,
+   "q": "Quanti grammi sono 3 chili e mezzo?",
+   "a": [
+    "350",
+    "3500",
+    "3050"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-log-1-007",
+   "c": "logica",
+   "b": 1,
+   "q": "Un rettangolo ha i lati di 8 cm e di 5 cm. Qual è il suo perimetro?",
+   "a": [
+    "40 cm",
+    "13 cm",
+    "26 cm"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-log-1-008",
+   "c": "logica",
+   "b": 1,
+   "q": "Qual è la metà di 350?",
+   "a": [
+    "170",
+    "185",
+    "175"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-log-1-009",
+   "c": "logica",
+   "b": 1,
+   "q": "Quanto fa i tre quarti di 20?",
+   "a": [
+    "16",
+    "12",
+    "15"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-log-1-010",
+   "c": "logica",
+   "b": 1,
+   "q": "Completa la serie: 2, 6, 18, 54, …",
+   "a": [
+    "108",
+    "126",
+    "162"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-log-1-011",
+   "c": "logica",
+   "b": 1,
+   "q": "Completa la serie: 1, 4, 9, 16, …",
+   "a": [
+    "25",
+    "24",
+    "30"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-log-1-012",
+   "c": "logica",
+   "b": 1,
+   "q": "Marta ha il triplo degli anni di suo fratello. Il fratello ha 6 anni. Quanti anni ha Marta?",
+   "a": [
+    "18",
+    "12",
+    "24"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-log-1-013",
+   "c": "logica",
+   "b": 1,
+   "q": "Un'ora e un quarto sono quanti minuti?",
+   "a": [
+    "65",
+    "90",
+    "75"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-log-1-014",
+   "c": "logica",
+   "b": 1,
+   "q": "Quanti spigoli ha un cubo?",
+   "a": [
+    "8",
+    "12",
+    "6"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-log-1-015",
+   "c": "logica",
+   "b": 1,
+   "q": "Quanti sono i numeri primi compresi tra 1 e 10?",
+   "a": [
+    "3",
+    "5",
+    "4"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-log-1-016",
+   "c": "logica",
+   "b": 1,
+   "q": "Qual è il più piccolo numero che si può dividere esattamente per 2, per 3 e per 4?",
+   "a": [
+    "12",
+    "24",
+    "36"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-log-1-017",
+   "c": "logica",
+   "b": 1,
+   "q": "Un quaderno costa 2,50 euro. Quanto costano 4 quaderni?",
+   "a": [
+    "10 euro",
+    "9 euro",
+    "12 euro"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-log-1-018",
+   "c": "logica",
+   "b": 1,
+   "q": "Hai 5 euro e compri una gomma da 1,20 euro e un righello da 2,30 euro. Quanto ti resta?",
+   "a": [
+    "1,50 euro",
+    "2,50 euro",
+    "1,30 euro"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-log-1-019",
+   "c": "logica",
+   "b": 1,
+   "q": "Quanti secondi ci sono in 2 minuti?",
+   "a": [
+    "160",
+    "120",
+    "180"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-log-1-020",
+   "c": "logica",
+   "b": 1,
+   "q": "Quante monete da 50 centesimi servono per fare 6 euro?",
+   "a": [
+    "12",
+    "10",
+    "8"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-log-1-021",
+   "c": "logica",
+   "b": 1,
+   "q": "Un quadrato ha il perimetro di 36 cm. Quanto è lungo un suo lato?",
+   "a": [
+    "12 cm",
+    "6 cm",
+    "9 cm"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-log-1-022",
+   "c": "logica",
+   "b": 1,
+   "q": "Quante cifre scrivi in tutto se scrivi di seguito i numeri da 1 a 10?",
+   "a": [
+    "10",
+    "12",
+    "11"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-log-1-023",
+   "c": "logica",
+   "b": 1,
+   "q": "Il prodotto di due numeri è 48 e uno dei due è 6. Quanto vale l'altro?",
+   "a": [
+    "7",
+    "8",
+    "9"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-log-1-024",
+   "c": "logica",
+   "b": 1,
+   "q": "Quanto fa 15 × 6?",
+   "a": [
+    "96",
+    "90",
+    "80"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-log-1-025",
+   "c": "logica",
+   "b": 1,
+   "q": "Qual è il primo numero primo dopo il 7?",
+   "a": [
+    "9",
+    "13",
+    "11"
+   ],
+   "k": 2
+  }
+ ]
+}

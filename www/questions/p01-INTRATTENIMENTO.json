@@ -1,0 +1,966 @@
+{
+ "pack": "p01-INTRATTENIMENTO",
+ "version": 1,
+ "questions": [
+  {
+   "id": "p01-int-2-001",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "Come si chiama il gufo bianco di Harry Potter?",
+   "a": [
+    "Edvige",
+    "Crosta",
+    "Grattastinchi"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-2-002",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "In cosa si evolve Pikachu?",
+   "a": [
+    "Pichu",
+    "Raichu",
+    "Charizard"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-2-003",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "In Minecraft, quale materiale serve per costruire un portale per il Nether?",
+   "a": [
+    "Diamante",
+    "Ferro",
+    "Ossidiana"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-2-004",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "Come si chiama il grosso mostro peloso e azzurro, amico di Mike, in «Monsters & Co.»?",
+   "a": [
+    "Sulley",
+    "Randall",
+    "Boo"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-2-005",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "Come si chiama il fedele amico che accompagna Frodo fino al Monte Fato?",
+   "a": [
+    "Gandalf",
+    "Sam",
+    "Boromir"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-2-006",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "In quale film Disney si canta «Hakuna Matata»?",
+   "a": [
+    "Aladdin",
+    "Tarzan",
+    "Il Re Leone"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-2-007",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "Come si chiama il panda protagonista di «Kung Fu Panda»?",
+   "a": [
+    "Po",
+    "Shifu",
+    "Tigre"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-2-008",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "Quale strumento musicale ha di solito sei corde?",
+   "a": [
+    "Il violino",
+    "La chitarra",
+    "Il contrabbasso"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-2-009",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "Come si chiama la pesciolina smemorata che aiuta Marlin in «Alla ricerca di Nemo»?",
+   "a": [
+    "Bruce",
+    "Gill",
+    "Dory"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-2-010",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "Quale gioco da tavolo prevede di comprare vie, stazioni e società con dadi e pedine?",
+   "a": [
+    "Monopoly",
+    "Risiko",
+    "Cluedo"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-2-011",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "Qual è l'identità segreta del supereroe Spider-Man?",
+   "a": [
+    "Bruce Wayne",
+    "Peter Parker",
+    "Clark Kent"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-2-012",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "Come si chiama l'orso che canta «Lo stretto indispensabile» ne «Il libro della giungla»?",
+   "a": [
+    "Bagheera",
+    "Shere Khan",
+    "Baloo"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-2-013",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "Come si chiama la città di cui è protettore Batman?",
+   "a": [
+    "Gotham City",
+    "Metropolis",
+    "Smallville"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-2-014",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "Quale cantante italiano è soprannominato «il Molleggiato»?",
+   "a": [
+    "Lucio Dalla",
+    "Adriano Celentano",
+    "Vasco Rossi"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-2-015",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "Quale sport magico si gioca volando sulle scope nei libri di Harry Potter?",
+   "a": [
+    "Gobbiglie",
+    "Scacchi magici",
+    "Quidditch"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-2-016",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "Come si chiama lo zio cattivo di Simba?",
+   "a": [
+    "Scar",
+    "Mufasa",
+    "Rafiki"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-2-017",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "Di che colore è il riccio Sonic?",
+   "a": [
+    "Rosso",
+    "Blu",
+    "Verde"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-2-018",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "Quale cantante ha inciso il successo «Shake It Off»?",
+   "a": [
+    "Katy Perry",
+    "Adele",
+    "Taylor Swift"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-2-019",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "Come si chiama il robot dorato che accompagna R2-D2 in «Star Wars»?",
+   "a": [
+    "C-3PO",
+    "BB-8",
+    "K-2SO"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-2-020",
+   "c": "intrattenimento",
+   "b": 2,
+   "q": "In quale film Disney compare il genio della lampada?",
+   "a": [
+    "Mulan",
+    "Aladdin",
+    "Pocahontas"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-3-001",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "Chi ha scritto «Il Piccolo Principe»?",
+   "a": [
+    "Jules Verne",
+    "Antoine de Saint-Exupéry",
+    "Victor Hugo"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-3-002",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "Nella serie «Il Trono di Spade», quale casata ha come stemma un lupo?",
+   "a": [
+    "Lannister",
+    "Targaryen",
+    "Stark"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-3-003",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "Quale cantautore britannico ha pubblicato il successo «Shape of You»?",
+   "a": [
+    "Ed Sheeran",
+    "Sam Smith",
+    "Harry Styles"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-3-004",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "Nel film «Matrix», quale pillola sceglie Neo per scoprire la verità?",
+   "a": [
+    "La blu",
+    "La rossa",
+    "La verde"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-3-005",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "Quale film del 1997 racconta l'affondamento di un transatlantico, con Leonardo DiCaprio e Kate Winslet?",
+   "a": [
+    "Pearl Harbor",
+    "Poseidon",
+    "Titanic"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-3-006",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "Chi ha diretto la trilogia cinematografica de «Il Signore degli Anelli»?",
+   "a": [
+    "Peter Jackson",
+    "Ridley Scott",
+    "James Cameron"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-3-007",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "Quale videogioco ha come protagonista l'archeologa Lara Croft?",
+   "a": [
+    "Uncharted",
+    "Tomb Raider",
+    "Resident Evil"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-3-008",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "Come si chiama il martello di Thor?",
+   "a": [
+    "Stormbreaker",
+    "Gungnir",
+    "Mjolnir"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-3-009",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "Quale gruppo ha inciso «Bohemian Rhapsody»?",
+   "a": [
+    "I Queen",
+    "I Led Zeppelin",
+    "I Rolling Stones"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-3-010",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "Come si chiama l'hobbit protagonista del romanzo «Lo Hobbit»?",
+   "a": [
+    "Frodo Baggins",
+    "Bilbo Baggins",
+    "Peregrino Tuc"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-3-011",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "In quale saga cinematografica compare Katniss Everdeen?",
+   "a": [
+    "Divergent",
+    "Maze Runner",
+    "Hunger Games"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-3-012",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "Quale cantante britannica ha inciso «Rolling in the Deep»?",
+   "a": [
+    "Adele",
+    "Amy Winehouse",
+    "Duffy"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-3-013",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "Come si chiama il protagonista saiyan di «Dragon Ball»?",
+   "a": [
+    "Vegeta",
+    "Goku",
+    "Piccolo"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-3-014",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "In quale anime il protagonista Rufy sogna di diventare il Re dei Pirati?",
+   "a": [
+    "Naruto",
+    "Bleach",
+    "One Piece"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-3-015",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "Chi è l'autore della canzone «La donna cannone»?",
+   "a": [
+    "Francesco De Gregori",
+    "Fabrizio De André",
+    "Lucio Battisti"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-3-016",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "Che modello di auto è la macchina del tempo in «Ritorno al futuro»?",
+   "a": [
+    "Ford Mustang",
+    "DeLorean",
+    "Maggiolino"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-3-017",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "Quale film Pixar è ambientato durante la festa messicana del Día de Muertos?",
+   "a": [
+    "Soul",
+    "Up",
+    "Coco"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-3-018",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "Come si chiama il cacciatore di mostri protagonista della saga «The Witcher»?",
+   "a": [
+    "Geralt di Rivia",
+    "Aragorn",
+    "Dante"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-3-019",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "Nei romanzi di Rick Riordan, di quale divinità greca è figlio Percy Jackson?",
+   "a": [
+    "Zeus",
+    "Poseidone",
+    "Ade"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-3-020",
+   "c": "intrattenimento",
+   "b": 3,
+   "q": "Quale personaggio dei Simpson è noto per l'esclamazione «Ay, caramba!»?",
+   "a": [
+    "Homer",
+    "Milhouse",
+    "Bart"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-4-001",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "Chi ha diretto il film «Pulp Fiction»?",
+   "a": [
+    "Martin Scorsese",
+    "David Fincher",
+    "Quentin Tarantino"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-4-002",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "Quale gruppo ha pubblicato nel 1973 l'album «The Dark Side of the Moon»?",
+   "a": [
+    "I Pink Floyd",
+    "I Led Zeppelin",
+    "I Genesis"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-4-003",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "In quale città italiana si svolge la Mostra internazionale d'arte cinematografica?",
+   "a": [
+    "Torino",
+    "Venezia",
+    "Roma"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-4-004",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "Chi ha diretto il film «Inception»?",
+   "a": [
+    "Denis Villeneuve",
+    "Ridley Scott",
+    "Christopher Nolan"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-4-005",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "Quale cantautore è autore della canzone «Albachiara»?",
+   "a": [
+    "Vasco Rossi",
+    "Ligabue",
+    "Zucchero"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-4-006",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "Quale azienda giapponese ha creato la console PlayStation?",
+   "a": [
+    "Sega",
+    "Sony",
+    "Nintendo"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-4-007",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "Come si chiama il bar in cui si ritrovano i protagonisti della sitcom «Friends»?",
+   "a": [
+    "MacLaren's Pub",
+    "Il Bronze",
+    "Central Perk"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-4-008",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "Quale film sudcoreano ha vinto l'Oscar come miglior film nel 2020?",
+   "a": [
+    "Parasite",
+    "Oldboy",
+    "Train to Busan"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-4-009",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "Chi ha composto la colonna sonora originale di «Star Wars»?",
+   "a": [
+    "Hans Zimmer",
+    "John Williams",
+    "Howard Shore"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-4-010",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "Chi ha diretto «C'era una volta il West»?",
+   "a": [
+    "Sergio Corbucci",
+    "Dario Argento",
+    "Sergio Leone"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-4-011",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "Quale gruppo ha inciso «Smells Like Teen Spirit»?",
+   "a": [
+    "I Nirvana",
+    "I Pearl Jam",
+    "I Soundgarden"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-4-012",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "Come si chiama il detective creato da Arthur Conan Doyle?",
+   "a": [
+    "Hercule Poirot",
+    "Sherlock Holmes",
+    "Philip Marlowe"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-4-013",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "Quale attore interpreta il capitano Jack Sparrow in «Pirati dei Caraibi»?",
+   "a": [
+    "Orlando Bloom",
+    "Brad Pitt",
+    "Johnny Depp"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-4-014",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "Quale cantautore genovese ha scritto «La canzone di Marinella»?",
+   "a": [
+    "Fabrizio De André",
+    "Luigi Tenco",
+    "Gino Paoli"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-4-015",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "Quale studio di animazione giapponese ha prodotto «La città incantata»?",
+   "a": [
+    "Toei Animation",
+    "Studio Ghibli",
+    "Madhouse"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-4-016",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "Chi ha diretto il film «Shining» del 1980?",
+   "a": [
+    "Alfred Hitchcock",
+    "Brian De Palma",
+    "Stanley Kubrick"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-4-017",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "Quale artista ha pubblicato l'album «Thriller»?",
+   "a": [
+    "Michael Jackson",
+    "Prince",
+    "Stevie Wonder"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-4-018",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "Quale attore interpreta Rocky Balboa nel primo film della saga?",
+   "a": [
+    "Dolph Lundgren",
+    "Sylvester Stallone",
+    "Arnold Schwarzenegger"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-4-019",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "Quale sitcom ha come protagonisti Sheldon, Leonard e Penny?",
+   "a": [
+    "How I Met Your Mother",
+    "Modern Family",
+    "The Big Bang Theory"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-4-020",
+   "c": "intrattenimento",
+   "b": 4,
+   "q": "Chi è l'autore della canzone «Ma il cielo è sempre più blu»?",
+   "a": [
+    "Rino Gaetano",
+    "Pino Daniele",
+    "Eros Ramazzotti"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-5-001",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "Chi ha diretto «Il Padrino»?",
+   "a": [
+    "Francis Ford Coppola",
+    "Martin Scorsese",
+    "Brian De Palma"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-5-002",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "Quale film di Stanley Kubrick presenta il computer HAL 9000?",
+   "a": [
+    "Arancia meccanica",
+    "2001: Odissea nello spazio",
+    "Barry Lyndon"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-5-003",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "Chi ha diretto «Roma città aperta»?",
+   "a": [
+    "Vittorio De Sica",
+    "Luchino Visconti",
+    "Roberto Rossellini"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-5-004",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "Chi ha diretto «Il Gattopardo» del 1963?",
+   "a": [
+    "Luchino Visconti",
+    "Federico Fellini",
+    "Michelangelo Antonioni"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-5-005",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "Quale attore interpretò il Joker ne «Il cavaliere oscuro» del 2008?",
+   "a": [
+    "Joaquin Phoenix",
+    "Heath Ledger",
+    "Jack Nicholson"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-5-006",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "Chi era il cantante dei Led Zeppelin?",
+   "a": [
+    "Roger Daltrey",
+    "Mick Jagger",
+    "Robert Plant"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-5-007",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "In quale anno si tenne il festival di Woodstock?",
+   "a": [
+    "1969",
+    "1967",
+    "1972"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-5-008",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "In quale film di Hitchcock compare la celebre scena della doccia?",
+   "a": [
+    "Gli uccelli",
+    "Psyco",
+    "La finestra sul cortile"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-5-009",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "Chi ha diretto «Nuovo Cinema Paradiso»?",
+   "a": [
+    "Gabriele Salvatores",
+    "Paolo Sorrentino",
+    "Giuseppe Tornatore"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-5-010",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "Quale film di Paolo Sorrentino ha vinto l'Oscar come miglior film straniero nel 2014?",
+   "a": [
+    "La grande bellezza",
+    "Il divo",
+    "Youth"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-5-011",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "Chi ha vinto il Festival di Sanremo del 1958 con «Nel blu dipinto di blu»?",
+   "a": [
+    "Renato Carosone",
+    "Domenico Modugno",
+    "Fred Buscaglione"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-5-012",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "Chi ha diretto «Il settimo sigillo»?",
+   "a": [
+    "Andrej Tarkovskij",
+    "Carl Theodor Dreyer",
+    "Ingmar Bergman"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-5-013",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "Chi ha diretto «Blade Runner» del 1982?",
+   "a": [
+    "Ridley Scott",
+    "James Cameron",
+    "Paul Verhoeven"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-5-014",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "Quale attrice italiana ha vinto l'Oscar per «La ciociara»?",
+   "a": [
+    "Gina Lollobrigida",
+    "Sophia Loren",
+    "Anna Magnani"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-5-015",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "Quale serie TV è ambientata nell'agenzia pubblicitaria Sterling Cooper?",
+   "a": [
+    "I Soprano",
+    "Suits",
+    "Mad Men"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-5-016",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "Chi ha diretto «Taxi Driver»?",
+   "a": [
+    "Martin Scorsese",
+    "Sidney Lumet",
+    "Michael Cimino"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-5-017",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "Quale attore ha dato vita al ragioniere Ugo Fantozzi?",
+   "a": [
+    "Renato Pozzetto",
+    "Paolo Villaggio",
+    "Carlo Verdone"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-int-5-018",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "Chi ha diretto «Quarto potere»?",
+   "a": [
+    "John Ford",
+    "Billy Wilder",
+    "Orson Welles"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-int-5-019",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "Quale gruppo rock italiano ha come cantante Piero Pelù?",
+   "a": [
+    "I Litfiba",
+    "I Negrita",
+    "I Subsonica"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-int-5-020",
+   "c": "intrattenimento",
+   "b": 5,
+   "q": "Chi è l'autore del romanzo di fantascienza «Dune»?",
+   "a": [
+    "Isaac Asimov",
+    "Frank Herbert",
+    "Arthur C. Clarke"
+   ],
+   "k": 1
+  }
+ ]
+}

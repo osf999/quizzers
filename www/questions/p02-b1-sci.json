@@ -1,0 +1,306 @@
+{
+ "pack": "p02-b1-sci",
+ "version": 1,
+ "questions": [
+  {
+   "id": "p02-sci-1-001",
+   "c": "scienza",
+   "b": 1,
+   "q": "Quante ossa ha il corpo di una persona adulta?",
+   "a": [
+    "106",
+    "206",
+    "306"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-sci-1-002",
+   "c": "scienza",
+   "b": 1,
+   "q": "Quante cavità (camere) ha il cuore umano?",
+   "a": [
+    "Due",
+    "Tre",
+    "Quattro"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-sci-1-003",
+   "c": "scienza",
+   "b": 1,
+   "q": "Quale gas assorbono le piante dall'aria per fare la fotosintesi?",
+   "a": [
+    "Ossigeno",
+    "Anidride carbonica",
+    "Azoto"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-sci-1-004",
+   "c": "scienza",
+   "b": 1,
+   "q": "Quanti sono i pianeti del Sistema Solare?",
+   "a": [
+    "Otto",
+    "Sette",
+    "Nove"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-sci-1-005",
+   "c": "scienza",
+   "b": 1,
+   "q": "Quale pianeta è il più vicino al Sole?",
+   "a": [
+    "Mercurio",
+    "Venere",
+    "Marte"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-sci-1-006",
+   "c": "scienza",
+   "b": 1,
+   "q": "Quale di questi animali è un anfibio?",
+   "a": [
+    "La lucertola",
+    "La salamandra",
+    "La tartaruga"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-sci-1-007",
+   "c": "scienza",
+   "b": 1,
+   "q": "Come si chiama il passaggio dell'acqua dallo stato liquido a quello di vapore?",
+   "a": [
+    "Evaporazione",
+    "Condensazione",
+    "Fusione"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-sci-1-008",
+   "c": "scienza",
+   "b": 1,
+   "q": "Quali organi filtrano il sangue e producono l'urina?",
+   "a": [
+    "Il fegato",
+    "La milza",
+    "I reni"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-sci-1-009",
+   "c": "scienza",
+   "b": 1,
+   "q": "Quanti denti ha un adulto, compresi quelli del giudizio?",
+   "a": [
+    "28",
+    "36",
+    "32"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-sci-1-010",
+   "c": "scienza",
+   "b": 1,
+   "q": "Quale di questi animali ha tre cuori?",
+   "a": [
+    "Il delfino",
+    "Il polpo",
+    "Lo squalo"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-sci-1-011",
+   "c": "scienza",
+   "b": 1,
+   "q": "Come si chiama lo strato più esterno della Terra, su cui viviamo?",
+   "a": [
+    "Mantello",
+    "Nucleo",
+    "Crosta"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-sci-1-012",
+   "c": "scienza",
+   "b": 1,
+   "q": "Quale è l'unico mammifero capace di volare davvero?",
+   "a": [
+    "Lo scoiattolo volante",
+    "Il gufo",
+    "Il pipistrello"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-sci-1-013",
+   "c": "scienza",
+   "b": 1,
+   "q": "Come si chiamano le rocce che nascono dal raffreddamento del magma?",
+   "a": [
+    "Magmatiche",
+    "Sedimentarie",
+    "Metamorfiche"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-sci-1-014",
+   "c": "scienza",
+   "b": 1,
+   "q": "Quale parte del fiore si trasforma in frutto?",
+   "a": [
+    "Il petalo",
+    "L'ovario",
+    "Lo stelo"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-sci-1-015",
+   "c": "scienza",
+   "b": 1,
+   "q": "Come si chiama un animale che mangia sia piante sia carne?",
+   "a": [
+    "Erbivoro",
+    "Onnivoro",
+    "Carnivoro"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-sci-1-016",
+   "c": "scienza",
+   "b": 1,
+   "q": "Quale vitamina produce il nostro corpo grazie alla luce del Sole?",
+   "a": [
+    "Vitamina D",
+    "Vitamina C",
+    "Vitamina A"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-sci-1-017",
+   "c": "scienza",
+   "b": 1,
+   "q": "Quale di questi animali NON è un insetto?",
+   "a": [
+    "La formica",
+    "La mosca",
+    "Il ragno"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-sci-1-018",
+   "c": "scienza",
+   "b": 1,
+   "q": "Quale gas è presente in maggior quantità nell'aria che respiriamo?",
+   "a": [
+    "Ossigeno",
+    "Idrogeno",
+    "Azoto"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-sci-1-019",
+   "c": "scienza",
+   "b": 1,
+   "q": "A quale temperatura bolle l'acqua pura al livello del mare?",
+   "a": [
+    "90 °C",
+    "100 °C",
+    "120 °C"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-sci-1-020",
+   "c": "scienza",
+   "b": 1,
+   "q": "Quale di questi animali va in letargo durante l'inverno?",
+   "a": [
+    "Il cavallo",
+    "La gallina",
+    "La marmotta"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-sci-1-021",
+   "c": "scienza",
+   "b": 1,
+   "q": "Quali vasi portano il sangue dal cuore verso il resto del corpo?",
+   "a": [
+    "Le arterie",
+    "Le vene",
+    "I bronchi"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-sci-1-022",
+   "c": "scienza",
+   "b": 1,
+   "q": "Qual è l'osso più lungo del corpo umano?",
+   "a": [
+    "Il femore",
+    "L'omero",
+    "La tibia"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-sci-1-023",
+   "c": "scienza",
+   "b": 1,
+   "q": "Su quale pianeta si trova la Grande Macchia Rossa, una tempesta enorme?",
+   "a": [
+    "Giove",
+    "Marte",
+    "Nettuno"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-sci-1-024",
+   "c": "scienza",
+   "b": 1,
+   "q": "Come si chiama la forza che ci tiene attaccati al suolo?",
+   "a": [
+    "Magnetismo",
+    "Gravità",
+    "Attrito"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-sci-1-025",
+   "c": "scienza",
+   "b": 1,
+   "q": "Che cosa succede al volume dell'acqua quando si trasforma in ghiaccio?",
+   "a": [
+    "Diminuisce",
+    "Resta uguale",
+    "Aumenta"
+   ],
+   "k": 2
+  }
+ ]
+}

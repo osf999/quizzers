@@ -1,0 +1,56 @@
+# Compila l'APK Android con Capacitor e lo pubblica come Release scaricabile.
+# Firma: usa i secret KEYSTORE_BASE64, KEYSTORE_PASSWORD, KEY_ALIAS (stessa chiave sempre => aggiornamenti senza perdere i dati).
+name: Compila APK
+on:
+  push:
+    branches: [main]
+    paths: ['www/**', 'capacitor.config.json', 'package.json', 'assets/**', '.github/workflows/android.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - uses: android-actions/setup-android@v3
+      - name: Dipendenze
+        run: npm install --no-audit --no-fund
+      - name: Progetto Android
+        run: |
+          npx cap add android
+          npx capacitor-assets generate --android --iconBackgroundColor '#e8452f' --splashBackgroundColor '#e8452f' || echo "icone: uso default"
+          npx cap sync android
+      - name: Numero di versione
+        run: |
+          VC=$((100 + ${{ github.run_number }}))
+          VN="0.6.${{ github.run_number }}"
+          sed -i "s/versionCode [0-9]*/versionCode $VC/; s/versionName \"[^\"]*\"/versionName \"$VN\"/" android/app/build.gradle
+          echo "VN=$VN" >> $GITHUB_ENV
+      - name: Compila
+        run: cd android && ./gradlew assembleRelease --no-daemon
+      - name: Firma
+        env:
+          KS: ${{ secrets.KEYSTORE_BASE64 }}
+          KP: ${{ secrets.KEYSTORE_PASSWORD }}
+          KA: ${{ secrets.KEY_ALIAS }}
+        run: |
+          if [ -z "$KS" ]; then echo "::warning::Secret di firma mancanti: APK non pubblicato"; echo "SKIP=1" >> $GITHUB_ENV; exit 0; fi
+          echo "$KS" | base64 -d > release.jks
+          BT=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
+          $BT/zipalign -p -f 4 android/app/build/outputs/apk/release/app-release-unsigned.apk aligned.apk
+          $BT/apksigner sign --ks release.jks --ks-pass env:KP --ks-key-alias "$KA" --key-pass env:KP --out Quizzers.apk aligned.apk
+          $BT/apksigner verify Quizzers.apk
+          rm release.jks
+      - name: Release
+        if: env.SKIP != '1'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ env.VN }}
+          name: Quizzers ${{ env.VN }}
+          files: Quizzers.apk
+          body: "Scarica Quizzers.apk sul telefono Android e aprilo per installare o aggiornare."

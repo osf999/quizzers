@@ -1,0 +1,966 @@
+{
+ "pack": "p01-ARTE",
+ "version": 1,
+ "questions": [
+  {
+   "id": "p01-art-2-001",
+   "c": "arte",
+   "b": 2,
+   "q": "Chi ha dipinto 'La nascita di Venere'?",
+   "a": [
+    "Raffaello Sanzio",
+    "Sandro Botticelli",
+    "Caravaggio"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-2-002",
+   "c": "arte",
+   "b": 2,
+   "q": "In quale città si trova la Galleria degli Uffizi?",
+   "a": [
+    "Siena",
+    "Venezia",
+    "Firenze"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-2-003",
+   "c": "arte",
+   "b": 2,
+   "q": "Chi ha scritto il libro 'Cuore'?",
+   "a": [
+    "Edmondo De Amicis",
+    "Carlo Collodi",
+    "Gianni Rodari"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-2-004",
+   "c": "arte",
+   "b": 2,
+   "q": "Quale compositore scrisse la Nona sinfonia con l'Inno alla gioia?",
+   "a": [
+    "Wolfgang Amadeus Mozart",
+    "Johann Sebastian Bach",
+    "Ludwig van Beethoven"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-2-005",
+   "c": "arte",
+   "b": 2,
+   "q": "Come si chiama il famoso teatro d'opera di Milano?",
+   "a": [
+    "Teatro alla Scala",
+    "La Fenice",
+    "Teatro San Carlo"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-2-006",
+   "c": "arte",
+   "b": 2,
+   "q": "Chi ha scritto 'Il piccolo principe'?",
+   "a": [
+    "Jules Verne",
+    "Antoine de Saint-Exupéry",
+    "Victor Hugo"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-2-007",
+   "c": "arte",
+   "b": 2,
+   "q": "Chi ha scritto 'Le avventure di Tom Sawyer'?",
+   "a": [
+    "Mark Twain",
+    "Charles Dickens",
+    "Robert Louis Stevenson"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-2-008",
+   "c": "arte",
+   "b": 2,
+   "q": "Chi ha scritto 'Oliver Twist'?",
+   "a": [
+    "Mark Twain",
+    "Charles Dickens",
+    "Jules Verne"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-2-009",
+   "c": "arte",
+   "b": 2,
+   "q": "Quale grande strumento con canne e pedali si trova spesso nelle chiese?",
+   "a": [
+    "La fisarmonica",
+    "L'ocarina",
+    "L'organo"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-2-010",
+   "c": "arte",
+   "b": 2,
+   "q": "Come si chiama la tecnica di pittura su un muro con intonaco ancora fresco?",
+   "a": [
+    "Acquerello",
+    "Affresco",
+    "Mosaico"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-2-011",
+   "c": "arte",
+   "b": 2,
+   "q": "Chi compose l'opera 'Il flauto magico'?",
+   "a": [
+    "Giuseppe Verdi",
+    "Gioachino Rossini",
+    "Wolfgang Amadeus Mozart"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-2-012",
+   "c": "arte",
+   "b": 2,
+   "q": "Per quale evento fu costruita la Torre Eiffel nel 1889?",
+   "a": [
+    "L'Esposizione universale",
+    "Le Olimpiadi",
+    "L'incoronazione di un re"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-2-013",
+   "c": "arte",
+   "b": 2,
+   "q": "Quale scrittore inventò il detective Sherlock Holmes?",
+   "a": [
+    "Agatha Christie",
+    "Edgar Allan Poe",
+    "Arthur Conan Doyle"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-2-014",
+   "c": "arte",
+   "b": 2,
+   "q": "Chi ha inventato il personaggio di Pippi Calzelunghe?",
+   "a": [
+    "Astrid Lindgren",
+    "Gianni Rodari",
+    "Roald Dahl"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-2-015",
+   "c": "arte",
+   "b": 2,
+   "q": "Quale strumento a corde, di forma triangolare, si suona pizzicando?",
+   "a": [
+    "Il violoncello",
+    "L'arpa",
+    "L'oboe"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-2-016",
+   "c": "arte",
+   "b": 2,
+   "q": "Chi ha scritto 'Alice nel Paese delle Meraviglie'?",
+   "a": [
+    "Lewis Carroll",
+    "James Barrie",
+    "Rudyard Kipling"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-2-017",
+   "c": "arte",
+   "b": 2,
+   "q": "In quale città si trova la Basilica di San Marco, con i suoi mosaici dorati?",
+   "a": [
+    "Roma",
+    "Venezia",
+    "Napoli"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-2-018",
+   "c": "arte",
+   "b": 2,
+   "q": "Chi ha scritto 'Il giro del mondo in 80 giorni'?",
+   "a": [
+    "Alexandre Dumas",
+    "Mark Twain",
+    "Jules Verne"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-2-019",
+   "c": "arte",
+   "b": 2,
+   "q": "Chi ha scritto 'Robinson Crusoe'?",
+   "a": [
+    "Jonathan Swift",
+    "Daniel Defoe",
+    "Robert Louis Stevenson"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-2-020",
+   "c": "arte",
+   "b": 2,
+   "q": "Da quanti versi è formato un sonetto?",
+   "a": [
+    "10",
+    "20",
+    "14"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-3-001",
+   "c": "arte",
+   "b": 3,
+   "q": "Chi ha dipinto 'Il grido'?",
+   "a": [
+    "Edvard Munch",
+    "Gustav Klimt",
+    "Salvador Dalí"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-3-002",
+   "c": "arte",
+   "b": 3,
+   "q": "Quale pittore austriaco dipinse 'Il bacio' con ampie parti in foglia d'oro?",
+   "a": [
+    "Egon Schiele",
+    "Gustav Klimt",
+    "Edvard Munch"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-3-003",
+   "c": "arte",
+   "b": 3,
+   "q": "Chi dipinse 'La persistenza della memoria', con gli orologi molli?",
+   "a": [
+    "René Magritte",
+    "Joan Miró",
+    "Salvador Dalí"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-3-004",
+   "c": "arte",
+   "b": 3,
+   "q": "Chi ha scritto il 'Decameron'?",
+   "a": [
+    "Francesco Petrarca",
+    "Giovanni Boccaccio",
+    "Dante Alighieri"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-3-005",
+   "c": "arte",
+   "b": 3,
+   "q": "Chi compose il 'Bolero'?",
+   "a": [
+    "Claude Debussy",
+    "Erik Satie",
+    "Maurice Ravel"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-3-006",
+   "c": "arte",
+   "b": 3,
+   "q": "Chi ha scritto il romanzo '1984'?",
+   "a": [
+    "George Orwell",
+    "Aldous Huxley",
+    "H. G. Wells"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-3-007",
+   "c": "arte",
+   "b": 3,
+   "q": "Chi progettò la cupola del Duomo di Firenze?",
+   "a": [
+    "Leon Battista Alberti",
+    "Donato Bramante",
+    "Filippo Brunelleschi"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-3-008",
+   "c": "arte",
+   "b": 3,
+   "q": "Chi ha scritto 'Il fu Mattia Pascal'?",
+   "a": [
+    "Luigi Pirandello",
+    "Italo Svevo",
+    "Giovanni Verga"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-3-009",
+   "c": "arte",
+   "b": 3,
+   "q": "Chi ha scritto 'Il Principe'?",
+   "a": [
+    "Francesco Guicciardini",
+    "Niccolò Machiavelli",
+    "Giovanni Boccaccio"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-3-010",
+   "c": "arte",
+   "b": 3,
+   "q": "Chi ha scritto 'Orgoglio e pregiudizio'?",
+   "a": [
+    "Jane Austen",
+    "Charlotte Brontë",
+    "Mary Shelley"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-3-011",
+   "c": "arte",
+   "b": 3,
+   "q": "Chi compose l'opera 'La Bohème'?",
+   "a": [
+    "Giuseppe Verdi",
+    "Giacomo Puccini",
+    "Gioachino Rossini"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-3-012",
+   "c": "arte",
+   "b": 3,
+   "q": "Chi dipinse 'La ragazza con l'orecchino di perla'?",
+   "a": [
+    "Rembrandt",
+    "Frans Hals",
+    "Jan Vermeer"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-3-013",
+   "c": "arte",
+   "b": 3,
+   "q": "Chi ha scritto 'Il vecchio e il mare'?",
+   "a": [
+    "John Steinbeck",
+    "Ernest Hemingway",
+    "Francis Scott Fitzgerald"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-3-014",
+   "c": "arte",
+   "b": 3,
+   "q": "Chi è il protagonista del poema 'Odissea'?",
+   "a": [
+    "Achille",
+    "Enea",
+    "Ulisse"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-3-015",
+   "c": "arte",
+   "b": 3,
+   "q": "Quale scultore francese creò 'Il pensatore'?",
+   "a": [
+    "Auguste Rodin",
+    "Antonio Canova",
+    "Gian Lorenzo Bernini"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-3-016",
+   "c": "arte",
+   "b": 3,
+   "q": "Quale scultore italiano realizzò 'Amore e Psiche'?",
+   "a": [
+    "Gian Lorenzo Bernini",
+    "Donatello",
+    "Antonio Canova"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-3-017",
+   "c": "arte",
+   "b": 3,
+   "q": "In quale città si trova il museo del Louvre?",
+   "a": [
+    "Parigi",
+    "Londra",
+    "Bruxelles"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-3-018",
+   "c": "arte",
+   "b": 3,
+   "q": "Chi ha scritto 'Il Signore degli Anelli'?",
+   "a": [
+    "C. S. Lewis",
+    "J. R. R. Tolkien",
+    "Roald Dahl"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-3-019",
+   "c": "arte",
+   "b": 3,
+   "q": "Chi compose il balletto 'Il lago dei cigni'?",
+   "a": [
+    "Pëtr Il'ič Čajkovskij",
+    "Igor Stravinskij",
+    "Sergej Prokof'ev"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-3-020",
+   "c": "arte",
+   "b": 3,
+   "q": "Chi ha scritto 'Moby Dick'?",
+   "a": [
+    "Edgar Allan Poe",
+    "Herman Melville",
+    "Nathaniel Hawthorne"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-4-001",
+   "c": "arte",
+   "b": 4,
+   "q": "Chi ha scritto il romanzo 'Il Gattopardo'?",
+   "a": [
+    "Leonardo Sciascia",
+    "Giovanni Verga",
+    "Giuseppe Tomasi di Lampedusa"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-4-002",
+   "c": "arte",
+   "b": 4,
+   "q": "Chi ha scritto 'Se questo è un uomo'?",
+   "a": [
+    "Primo Levi",
+    "Cesare Pavese",
+    "Alberto Moravia"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-4-003",
+   "c": "arte",
+   "b": 4,
+   "q": "Chi ha scritto 'I Malavoglia'?",
+   "a": [
+    "Luigi Pirandello",
+    "Giovanni Verga",
+    "Italo Svevo"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-4-004",
+   "c": "arte",
+   "b": 4,
+   "q": "Chi dipinse 'La zattera della Medusa'?",
+   "a": [
+    "Théodore Géricault",
+    "Eugène Delacroix",
+    "Jacques-Louis David"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-4-005",
+   "c": "arte",
+   "b": 4,
+   "q": "Chi dipinse 'La libertà che guida il popolo'?",
+   "a": [
+    "Théodore Géricault",
+    "Eugène Delacroix",
+    "Gustave Courbet"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-4-006",
+   "c": "arte",
+   "b": 4,
+   "q": "Quale architetto ideò la Sagrada Família di Barcellona?",
+   "a": [
+    "Frank Gehry",
+    "Santiago Calatrava",
+    "Antoni Gaudí"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-4-007",
+   "c": "arte",
+   "b": 4,
+   "q": "Chi compose la 'Messa in si minore' e 'Il clavicembalo ben temperato'?",
+   "a": [
+    "Georg Friedrich Händel",
+    "Johann Sebastian Bach",
+    "Joseph Haydn"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-4-008",
+   "c": "arte",
+   "b": 4,
+   "q": "Chi ha scritto 'Delitto e castigo'?",
+   "a": [
+    "Lev Tolstoj",
+    "Nikolaj Gogol'",
+    "Fëdor Dostoevskij"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-4-009",
+   "c": "arte",
+   "b": 4,
+   "q": "Con quale pittore Picasso fondò il Cubismo?",
+   "a": [
+    "Georges Braque",
+    "Henri Matisse",
+    "Fernand Léger"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-4-010",
+   "c": "arte",
+   "b": 4,
+   "q": "Quale poeta italiano scrisse la raccolta 'Alcyone'?",
+   "a": [
+    "Giovanni Pascoli",
+    "Giuseppe Ungaretti",
+    "Gabriele D'Annunzio"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-4-011",
+   "c": "arte",
+   "b": 4,
+   "q": "Chi ha scritto il 'Canzoniere' dedicato a Laura?",
+   "a": [
+    "Francesco Petrarca",
+    "Giovanni Boccaccio",
+    "Ludovico Ariosto"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-4-012",
+   "c": "arte",
+   "b": 4,
+   "q": "Chi ha scritto 'La coscienza di Zeno'?",
+   "a": [
+    "Luigi Pirandello",
+    "Italo Svevo",
+    "Alberto Moravia"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-4-013",
+   "c": "arte",
+   "b": 4,
+   "q": "Quale poeta italiano ricevette il Nobel per la letteratura nel 1959?",
+   "a": [
+    "Salvatore Quasimodo",
+    "Giuseppe Ungaretti",
+    "Giosuè Carducci"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-4-014",
+   "c": "arte",
+   "b": 4,
+   "q": "Chi progettò il colonnato di Piazza San Pietro a Roma?",
+   "a": [
+    "Francesco Borromini",
+    "Gian Lorenzo Bernini",
+    "Michelangelo"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-4-015",
+   "c": "arte",
+   "b": 4,
+   "q": "Chi dipinse 'La scuola di Atene' in Vaticano?",
+   "a": [
+    "Michelangelo",
+    "Leonardo da Vinci",
+    "Raffaello Sanzio"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-4-016",
+   "c": "arte",
+   "b": 4,
+   "q": "Chi dipinse 'Le déjeuner sur l'herbe' ('Colazione sull'erba')?",
+   "a": [
+    "Pierre-Auguste Renoir",
+    "Édouard Manet",
+    "Edgar Degas"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-4-017",
+   "c": "arte",
+   "b": 4,
+   "q": "Chi compose il balletto 'La sagra della primavera'?",
+   "a": [
+    "Pëtr Il'ič Čajkovskij",
+    "Maurice Ravel",
+    "Igor Stravinskij"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-4-018",
+   "c": "arte",
+   "b": 4,
+   "q": "Chi ha scritto 'Cent'anni di solitudine'?",
+   "a": [
+    "Gabriel García Márquez",
+    "Jorge Luis Borges",
+    "Pablo Neruda"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-4-019",
+   "c": "arte",
+   "b": 4,
+   "q": "Chi ha scritto il romanzo 'Ulisse' (1922)?",
+   "a": [
+    "Virginia Woolf",
+    "Samuel Beckett",
+    "James Joyce"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-4-020",
+   "c": "arte",
+   "b": 4,
+   "q": "Chi ha scritto 'Il visconte dimezzato'?",
+   "a": [
+    "Italo Calvino",
+    "Dino Buzzati",
+    "Cesare Pavese"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-5-001",
+   "c": "arte",
+   "b": 5,
+   "q": "Chi dipinse 'Las Meninas'?",
+   "a": [
+    "Francisco Goya",
+    "Diego Velázquez",
+    "El Greco"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-5-002",
+   "c": "arte",
+   "b": 5,
+   "q": "Chi dipinse 'La ronda di notte'?",
+   "a": [
+    "Jan Vermeer",
+    "Pieter Paul Rubens",
+    "Rembrandt"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-5-003",
+   "c": "arte",
+   "b": 5,
+   "q": "Chi ha scritto 'Madame Bovary'?",
+   "a": [
+    "Gustave Flaubert",
+    "Honoré de Balzac",
+    "Émile Zola"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-5-004",
+   "c": "arte",
+   "b": 5,
+   "q": "Chi ha scritto 'Alla ricerca del tempo perduto'?",
+   "a": [
+    "Albert Camus",
+    "André Gide",
+    "Marcel Proust"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-5-005",
+   "c": "arte",
+   "b": 5,
+   "q": "Chi progettò la chiesa di Sant'Ivo alla Sapienza a Roma?",
+   "a": [
+    "Francesco Borromini",
+    "Gian Lorenzo Bernini",
+    "Carlo Maderno"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-5-006",
+   "c": "arte",
+   "b": 5,
+   "q": "Chi compose 'Pierrot lunaire'?",
+   "a": [
+    "Alban Berg",
+    "Arnold Schönberg",
+    "Gustav Mahler"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-5-007",
+   "c": "arte",
+   "b": 5,
+   "q": "Chi progettò il Museo Guggenheim di New York?",
+   "a": [
+    "Frank Lloyd Wright",
+    "Frank Gehry",
+    "Ludwig Mies van der Rohe"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-5-008",
+   "c": "arte",
+   "b": 5,
+   "q": "Chi dipinse il trittico 'Il giardino delle delizie'?",
+   "a": [
+    "Pieter Bruegel il Vecchio",
+    "Hieronymus Bosch",
+    "Jan van Eyck"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-5-009",
+   "c": "arte",
+   "b": 5,
+   "q": "Chi ha scritto 'Il processo'?",
+   "a": [
+    "Robert Musil",
+    "Thomas Mann",
+    "Franz Kafka"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-5-010",
+   "c": "arte",
+   "b": 5,
+   "q": "Chi ha scritto 'Guerra e pace'?",
+   "a": [
+    "Ivan Turgenev",
+    "Lev Tolstoj",
+    "Anton Čechov"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-5-011",
+   "c": "arte",
+   "b": 5,
+   "q": "Chi ha scritto l''Orlando furioso'?",
+   "a": [
+    "Torquato Tasso",
+    "Matteo Maria Boiardo",
+    "Ludovico Ariosto"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-5-012",
+   "c": "arte",
+   "b": 5,
+   "q": "Chi dipinse il 'Cristo morto', noto per il forte scorcio, oggi a Brera?",
+   "a": [
+    "Andrea Mantegna",
+    "Piero della Francesca",
+    "Giotto"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-5-013",
+   "c": "arte",
+   "b": 5,
+   "q": "Chi affrescò la Cappella degli Scrovegni a Padova?",
+   "a": [
+    "Cimabue",
+    "Masaccio",
+    "Giotto"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-5-014",
+   "c": "arte",
+   "b": 5,
+   "q": "In quale città si trova la Pinacoteca di Brera?",
+   "a": [
+    "Milano",
+    "Torino",
+    "Bologna"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-5-015",
+   "c": "arte",
+   "b": 5,
+   "q": "Chi compose l'opera 'L'elisir d'amore'?",
+   "a": [
+    "Vincenzo Bellini",
+    "Gaetano Donizetti",
+    "Gioachino Rossini"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-5-016",
+   "c": "arte",
+   "b": 5,
+   "q": "Chi ha scritto 'Il deserto dei Tartari'?",
+   "a": [
+    "Dino Buzzati",
+    "Giorgio Bassani",
+    "Tommaso Landolfi"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p01-art-5-017",
+   "c": "arte",
+   "b": 5,
+   "q": "Quale movimento artistico ebbe il suo manifesto, scritto da André Breton, nel 1924?",
+   "a": [
+    "Dadaismo",
+    "Surrealismo",
+    "Futurismo"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-5-018",
+   "c": "arte",
+   "b": 5,
+   "q": "Chi ha scritto 'Il maestro e Margherita'?",
+   "a": [
+    "Boris Pasternak",
+    "Vladimir Nabokov",
+    "Michail Bulgakov"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p01-art-5-019",
+   "c": "arte",
+   "b": 5,
+   "q": "Chi progettò la Villa Savoye, vicino a Parigi?",
+   "a": [
+    "Ludwig Mies van der Rohe",
+    "Le Corbusier",
+    "Walter Gropius"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p01-art-5-020",
+   "c": "arte",
+   "b": 5,
+   "q": "Quale pittore fiammingo dipinse 'I coniugi Arnolfini'?",
+   "a": [
+    "Hans Memling",
+    "Pieter Bruegel il Vecchio",
+    "Jan van Eyck"
+   ],
+   "k": 2
+  }
+ ]
+}

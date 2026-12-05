@@ -1,0 +1,306 @@
+{
+ "pack": "p02-b1-art",
+ "version": 1,
+ "questions": [
+  {
+   "id": "p02-art-1-001",
+   "c": "arte",
+   "b": 1,
+   "q": "Quanti tasti ha un pianoforte?",
+   "a": [
+    "78",
+    "88",
+    "98"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-art-1-002",
+   "c": "arte",
+   "b": 1,
+   "q": "Chi dipinse gli affreschi sul soffitto della Cappella Sistina?",
+   "a": [
+    "Leonardo da Vinci",
+    "Giotto",
+    "Michelangelo"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-art-1-003",
+   "c": "arte",
+   "b": 1,
+   "q": "Chi scrisse \"Le avventure di Pinocchio\"?",
+   "a": [
+    "Carlo Collodi",
+    "Gianni Rodari",
+    "Edmondo De Amicis"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-art-1-004",
+   "c": "arte",
+   "b": 1,
+   "q": "Chi scrisse il libro \"Cuore\"?",
+   "a": [
+    "Carlo Collodi",
+    "Emilio Salgari",
+    "Edmondo De Amicis"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-art-1-005",
+   "c": "arte",
+   "b": 1,
+   "q": "Chi scrisse \"Le avventure di Tom Sawyer\"?",
+   "a": [
+    "Mark Twain",
+    "Charles Dickens",
+    "Robert Louis Stevenson"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-art-1-006",
+   "c": "arte",
+   "b": 1,
+   "q": "Chi scrisse \"L'isola del tesoro\"?",
+   "a": [
+    "Jules Verne",
+    "Daniel Defoe",
+    "Robert Louis Stevenson"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-art-1-007",
+   "c": "arte",
+   "b": 1,
+   "q": "Chi scrisse \"Ventimila leghe sotto i mari\"?",
+   "a": [
+    "Emilio Salgari",
+    "Jules Verne",
+    "Robert Louis Stevenson"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-art-1-008",
+   "c": "arte",
+   "b": 1,
+   "q": "Chi scrisse \"Il Piccolo Principe\"?",
+   "a": [
+    "Jules Verne",
+    "Antoine de Saint-Exupéry",
+    "Hans Christian Andersen"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-art-1-009",
+   "c": "arte",
+   "b": 1,
+   "q": "Chi scrisse la fiaba \"La Sirenetta\"?",
+   "a": [
+    "Fratelli Grimm",
+    "Carlo Collodi",
+    "Hans Christian Andersen"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-art-1-010",
+   "c": "arte",
+   "b": 1,
+   "q": "Quante corde ha un violino?",
+   "a": [
+    "6",
+    "5",
+    "4"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-art-1-011",
+   "c": "arte",
+   "b": 1,
+   "q": "Quante sono le note musicali di una scala (do, re, mi…) prima di ricominciare dal do?",
+   "a": [
+    "8",
+    "7",
+    "6"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-art-1-012",
+   "c": "arte",
+   "b": 1,
+   "q": "Quale di questi strumenti appartiene alla famiglia degli ottoni?",
+   "a": [
+    "Flauto",
+    "Tromba",
+    "Clarinetto"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-art-1-013",
+   "c": "arte",
+   "b": 1,
+   "q": "Chi compose \"Le quattro stagioni\"?",
+   "a": [
+    "Wolfgang Amadeus Mozart",
+    "Giuseppe Verdi",
+    "Antonio Vivaldi"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-art-1-014",
+   "c": "arte",
+   "b": 1,
+   "q": "Chi compose l'opera \"Aida\"?",
+   "a": [
+    "Giacomo Puccini",
+    "Giuseppe Verdi",
+    "Gioachino Rossini"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-art-1-015",
+   "c": "arte",
+   "b": 1,
+   "q": "Chi compose l'opera \"Il flauto magico\"?",
+   "a": [
+    "Wolfgang Amadeus Mozart",
+    "Ludwig van Beethoven",
+    "Johann Sebastian Bach"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-art-1-016",
+   "c": "arte",
+   "b": 1,
+   "q": "Quali due colori devi mescolare per ottenere il viola?",
+   "a": [
+    "Rosso e blu",
+    "Giallo e rosso",
+    "Giallo e blu"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-art-1-017",
+   "c": "arte",
+   "b": 1,
+   "q": "In quale città si trova la statua del David di Michelangelo?",
+   "a": [
+    "Roma",
+    "Firenze",
+    "Venezia"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-art-1-018",
+   "c": "arte",
+   "b": 1,
+   "q": "In quale città si trova la Cappella degli Scrovegni, affrescata da Giotto?",
+   "a": [
+    "Assisi",
+    "Padova",
+    "Ravenna"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-art-1-019",
+   "c": "arte",
+   "b": 1,
+   "q": "In quale città si trova il famoso teatro d'opera \"La Scala\"?",
+   "a": [
+    "Torino",
+    "Venezia",
+    "Milano"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-art-1-020",
+   "c": "arte",
+   "b": 1,
+   "q": "Chi dipinse il quadro \"I girasoli\"?",
+   "a": [
+    "Vincent van Gogh",
+    "Claude Monet",
+    "Pablo Picasso"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-art-1-021",
+   "c": "arte",
+   "b": 1,
+   "q": "Quale pittore spagnolo dipinse il grande quadro \"Guernica\"?",
+   "a": [
+    "Salvador Dalí",
+    "Joan Miró",
+    "Pablo Picasso"
+   ],
+   "k": 2
+  },
+  {
+   "id": "p02-art-1-022",
+   "c": "arte",
+   "b": 1,
+   "q": "Chi scrisse \"Le cronache di Narnia\"?",
+   "a": [
+    "C. S. Lewis",
+    "J. R. R. Tolkien",
+    "J. K. Rowling"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-art-1-023",
+   "c": "arte",
+   "b": 1,
+   "q": "Chi scrisse \"Il barone rampante\"?",
+   "a": [
+    "Italo Calvino",
+    "Gianni Rodari",
+    "Dino Buzzati"
+   ],
+   "k": 0
+  },
+  {
+   "id": "p02-art-1-024",
+   "c": "arte",
+   "b": 1,
+   "q": "Chi scrisse la \"Divina Commedia\"?",
+   "a": [
+    "Francesco Petrarca",
+    "Dante Alighieri",
+    "Giovanni Boccaccio"
+   ],
+   "k": 1
+  },
+  {
+   "id": "p02-art-1-025",
+   "c": "arte",
+   "b": 1,
+   "q": "In quale museo di Parigi si trova la Gioconda?",
+   "a": [
+    "Louvre",
+    "Orsay",
+    "Centre Pompidou"
+   ],
+   "k": 0
+  }
+ ]
+}
